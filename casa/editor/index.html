@@ -83,7 +83,7 @@ svg text{font-family:Archivo,system-ui,sans-serif;pointer-events:none}
 <div id="warn"></div>
 
 <h2>Cômodo selecionado</h2>
-<p id="none">Toque num cômodo para selecionar. Arraste para mover, puxe os quadradinhos azuis para mudar o tamanho.</p>
+<p id="none">Toque num cômodo para selecionar. Depois de selecionado, arraste para mover ou puxe os quadradinhos azuis para mudar o tamanho. Toque fora para soltar e voltar a rolar a planta.</p>
 <div id="ed" hidden>
 <div class="f">
 <div class="full"><label for="nm">Nome</label><input id="nm"></div>
@@ -116,7 +116,7 @@ svg text{font-family:Archivo,system-ui,sans-serif;pointer-events:none}
 <button id="json" hidden>Baixar JSON</button>
 <button id="copy">Copiar JSON</button>
 <button id="impb">Importar JSON</button><input id="imp" type="file" accept=".json,application/json" hidden>
-<button id="reset">Voltar ao estudo 06</button>
+<button id="reset">Voltar ao estudo 07</button>
 </div>
 <p class="hint" id="fmsg"></p>
 <p class="hint">Medidas de eixo. A área útil real fica 8 a 10% menor depois de descontar as paredes.</p>
@@ -126,7 +126,7 @@ svg text{font-family:Archivo,system-ui,sans-serif;pointer-events:none}
 {
 const CATS={social:['Social','#f3c98b',1],intimo:['Quartos','#a8c3ea',1],banho:['Banho / closet','#d3e3f4',1],servico:['Serviço','#e5d6b6',1],circ:['Circulação','#f6e9a8',1],ala:['Oficina / escritório','#d3c6ee',1],garagem:['Garagem','#cfcfcf',0],verde:['Área verde','#b9e0ad',0],agua:['Piscina','#7db4e8',0],externo:['Externo / deck','#e9e3d6',0]};
 const RAW=[['Garagem 3 carros','garagem',7,0,9,5],['Corredor de serviço','externo',0,5,2,27.5],['Jardim de inverno','verde',13.5,5,2.5,23.5],
-['Hall de entrada','circ',2,5,4.8,4],['Lavabo','banho',2,9,1.6,3],['Despensa','servico',3.6,9,3.2,3],['Área de serviço','servico',2,12,4.8,4],['Cozinha','social',2,16,4.8,8.5],['Corredor','circ',6.8,5,1.2,19.5],
+['Hall de entrada','circ',2,5,4.8,3.5],['Lavabo','banho',2,8.5,1.6,2.5],['Despensa','servico',3.6,8.5,3.2,2.5],['Área de serviço','servico',2,14,4.8,3.5],['Cozinha','social',2,17.5,4.8,7],['Corredor','circ',6.8,5,1.2,19.5],
 ['Armário 4','banho',8,5,2,1.5],['Banho 4','banho',8,6.5,2,2.5],['Quarto 4','intimo',10,5,3.5,4],
 ['Armário 3','banho',8,9,2,1.5],['Banho 3','banho',8,10.5,2,2.5],['Quarto 3','intimo',10,9,3.5,4],
 ['Armário 2','banho',8,13,2,1.5],['Banho 2','banho',8,14.5,2,2.5],['Quarto 2','intimo',10,13,3.5,4],
@@ -134,7 +134,7 @@ const RAW=[['Garagem 3 carros','garagem',7,0,9,5],['Corredor de serviço','exter
 ['Sala estar + jantar','social',2,24.5,7,8],['Sala (extensão)','social',9,28.5,1.5,4],['Biblioteca','social',9,24.5,4.5,4],['Reentrância verde','verde',10.5,28.5,5.5,4],
 ['Churrasqueira','social',0,32.5,4.5,5],['Oficina','ala',0,37.5,4.5,4],['Escritório','ala',0,37.5,4.5,4,1],
 ['Banho hóspede','banho',11.5,32.5,2.25,2.5],['Banho piscina','banho',13.75,32.5,2.25,2.5],['Quarto hóspede','intimo',11.5,35,4.5,3.5],
-['Deck','externo',4.5,32.5,7,3],['Piscina infantil','agua',5,35.5,6,4],['Raia 25 m','agua',6.75,39.5,2.5,25]];
+['Deck','externo',4.5,32.5,7,3],['Piscina infantil','agua',5,35.5,6,4],['Raia 25 m','agua',6.75,39.5,2.5,25],['Sala de TV','social',2,11,4.8,3]];
 const D0=()=>({lot:{w:16,d:72,recuo:5},rooms:RAW.map((r,i)=>({id:'r'+(i+1),name:r[0],cat:r[1],x:r[2],y:r[3],w:r[4],h:r[5],f:r[6]||0,cov:CATS[r[1]][2]}))});
 const $=id=>document.getElementById(id);
 const svg=$('plan'),wrap=$('wrap');
@@ -237,14 +237,15 @@ const snap=v=>Math.round(v/snapV)*snapV;
 svg.addEventListener('pointerdown',e=>{
   const h=e.target.closest('[data-h]'),g=e.target.closest('[data-id]');
   if(!h&&!g){if(sel){sel=null;draw();metrics();panel();}return;}
-  if(g&&!h){const id=g.dataset.id;if(sel!==id){sel=id;draw();metrics();panel();}}
+  if(g&&!h){const id=g.dataset.id;if(sel!==id){sel=id;draw();metrics();panel();if(e.pointerType!=='mouse')return;}}
   const r=S.rooms.find(x=>x.id===sel);if(!r)return;
   e.preventDefault();svg.setPointerCapture(e.pointerId);
-  drag={k:h?h.dataset.h:'move',p0:pt(e),o:{...r},prev:snapshot(),id:e.pointerId};
+  drag={k:h?h.dataset.h:'move',p0:pt(e),c0:[e.clientX,e.clientY],live:false,o:{...r},prev:snapshot(),id:e.pointerId};
 });
 svg.addEventListener('pointermove',e=>{
   if(!drag||e.pointerId!==drag.id)return;
   const r=S.rooms.find(x=>x.id===sel);if(!r)return;
+  if(!drag.live){if(Math.hypot(e.clientX-drag.c0[0],e.clientY-drag.c0[1])<5)return;drag.live=true;}
   const p=pt(e),dx=p.x-drag.p0.x,dy=p.y-drag.p0.y,o=drag.o,k=drag.k,mn=0.3;
   if(k==='move'){r.x=r3(snap(o.x+dx));r.y=r3(snap(o.y+dy));}
   else{
@@ -347,7 +348,7 @@ $('copy').addEventListener('click',async()=>{try{await navigator.clipboard.write
 $('impb').addEventListener('click',()=>$('imp').click());
 $('imp').addEventListener('change',async()=>{const f=$('imp').files[0];if(!f)return;try{const o=JSON.parse(await f.text());if(!Array.isArray(o.rooms))throw 0;edit(()=>{S=norm(o);sel=null;});fmsg('Planta importada.');}catch(e){fmsg('Arquivo inválido.');}$('imp').value='';});
 let armed=0;
-$('reset').addEventListener('click',()=>{if(Date.now()-armed>4000){armed=Date.now();$('reset').textContent='Toque de novo para confirmar';setTimeout(()=>{$('reset').textContent='Voltar ao estudo 06';},4000);return;}armed=0;$('reset').textContent='Voltar ao estudo 06';edit(()=>{S=D0();sel=null;});});
+$('reset').addEventListener('click',()=>{if(Date.now()-armed>4000){armed=Date.now();$('reset').textContent='Toque de novo para confirmar';setTimeout(()=>{$('reset').textContent='Voltar ao estudo 07';},4000);return;}armed=0;$('reset').textContent='Voltar ao estudo 07';edit(()=>{S=D0();sel=null;});});
 
 /* ---------- início ---------- */
 function start(h){
