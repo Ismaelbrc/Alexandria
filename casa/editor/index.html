@@ -116,7 +116,7 @@ svg text{font-family:Archivo,system-ui,sans-serif;pointer-events:none}
 <button id="json" hidden>Baixar JSON</button>
 <button id="copy">Copiar JSON</button>
 <button id="impb">Importar JSON</button><input id="imp" type="file" accept=".json,application/json" hidden>
-<button id="reset">Voltar ao estudo 07</button>
+<button id="reset">Voltar ao estudo 08</button>
 </div>
 <p class="hint" id="fmsg"></p>
 <p class="hint">Medidas de eixo. A área útil real fica 8 a 10% menor depois de descontar as paredes.</p>
@@ -125,17 +125,8 @@ svg text{font-family:Archivo,system-ui,sans-serif;pointer-events:none}
 <script>
 {
 const CATS={social:['Social','#f3c98b',1],intimo:['Quartos','#a8c3ea',1],banho:['Banho / closet','#d3e3f4',1],servico:['Serviço','#e5d6b6',1],circ:['Circulação','#f6e9a8',1],ala:['Oficina / escritório','#d3c6ee',1],garagem:['Garagem','#cfcfcf',0],verde:['Área verde','#b9e0ad',0],agua:['Piscina','#7db4e8',0],externo:['Externo / deck','#e9e3d6',0]};
-const RAW=[['Garagem 3 carros','garagem',7,0,9,5],['Corredor de serviço','externo',0,5,2,27.5],['Jardim de inverno','verde',13.5,5,2.5,23.5],
-['Hall de entrada','circ',2,5,4.8,3.5],['Lavabo','banho',2,8.5,1.6,2.5],['Despensa','servico',3.6,8.5,3.2,2.5],['Área de serviço','servico',2,14,4.8,3.5],['Cozinha','social',2,17.5,4.8,7],['Corredor','circ',6.8,5,1.2,19.5],
-['Armário 4','banho',8,5,2,1.5],['Banho 4','banho',8,6.5,2,2.5],['Quarto 4','intimo',10,5,3.5,4],
-['Armário 3','banho',8,9,2,1.5],['Banho 3','banho',8,10.5,2,2.5],['Quarto 3','intimo',10,9,3.5,4],
-['Armário 2','banho',8,13,2,1.5],['Banho 2','banho',8,14.5,2,2.5],['Quarto 2','intimo',10,13,3.5,4],
-['Closet master','banho',8,17,1.5,7.5],['Quarto master','intimo',9.5,17,4,4.5],['Banho master','banho',9.5,21.5,4,3],
-['Sala estar + jantar','social',2,24.5,7,8],['Sala (extensão)','social',9,28.5,1.5,4],['Biblioteca','social',9,24.5,4.5,4],['Reentrância verde','verde',10.5,28.5,5.5,4],
-['Churrasqueira','social',0,32.5,4.5,5],['Oficina','ala',0,37.5,4.5,4],['Escritório','ala',0,37.5,4.5,4,1],
-['Banho hóspede','banho',11.5,32.5,2.25,2.5],['Banho piscina','banho',13.75,32.5,2.25,2.5],['Quarto hóspede','intimo',11.5,35,4.5,3.5],
-['Deck','externo',4.5,32.5,7,3],['Piscina infantil','agua',5,35.5,6,4],['Raia 25 m','agua',6.75,39.5,2.5,25],['Sala de TV','social',2,11,4.8,3]];
-const D0=()=>({lot:{w:16,d:72,recuo:5},rooms:RAW.map((r,i)=>({id:'r'+(i+1),name:r[0],cat:r[1],x:r[2],y:r[3],w:r[4],h:r[5],f:r[6]||0,cov:CATS[r[1]][2]}))});
+const RAW=[["Garagem 3 carros", "garagem", 11, 0, 9, 5],["Jardim oeste / serviço", "externo", 0, 5, 2.5, 24],["Jardim de inverno (frente)", "verde", 17.5, 5, 2.5, 10.5],["Jardim de inverno (fundo)", "verde", 17.5, 20, 2.5, 9],["Hall de entrada", "circ", 8.2, 5, 4.8, 5],["Corredor suítes", "circ", 7, 5, 1.2, 11],["Banho + armário 4", "banho", 2.5, 5, 4.5, 2],["Quarto 4", "intimo", 2.5, 7, 4.5, 3.5],["Quarto 3", "intimo", 2.5, 10.5, 4.5, 3.5],["Banho + armário 3", "banho", 2.5, 14, 4.5, 2],["Biblioteca", "social", 13, 5, 4.5, 5],["Quarto 2", "intimo", 13, 10, 4.5, 3.5],["Banho + armário 2", "banho", 13, 13.5, 4.5, 2],["Sala de TV", "social", 8.2, 10, 4.8, 6],["Reentrância verde", "verde", 13, 15.5, 7, 4.5],["Closet master", "banho", 13, 20, 4.5, 2.5],["Banho master", "banho", 13, 22.5, 4.5, 2.5],["Quarto master", "intimo", 13, 25, 4.5, 4],["Lavabo", "banho", 2.5, 16, 2, 2.5],["Despensa", "servico", 4.5, 16, 2.5, 2.5],["Área de serviço", "servico", 2.5, 18.5, 4.5, 2.5],["Cozinha", "social", 2.5, 21, 4.5, 8],["Sala estar + jantar", "social", 7, 16, 6, 13],["Churrasqueira", "social", 0, 29, 5, 5],["Oficina", "ala", 0, 34, 5, 4],["Escritório", "ala", 0, 34, 5, 4, 1],["Banho hóspede", "banho", 15, 29, 2.5, 2.5],["Banho piscina", "banho", 17.5, 29, 2.5, 2.5],["Quarto hóspede", "intimo", 15, 31.5, 5, 3.5],["Deck", "externo", 5, 29, 10, 3],["Piscina infantil", "agua", 7, 32, 6, 4],["Raia 25 m", "agua", 8.75, 36, 2.5, 25]];
+const D0=()=>({lot:{w:20,d:64,recuo:5},rooms:RAW.map((r,i)=>({id:'r'+(i+1),name:r[0],cat:r[1],x:r[2],y:r[3],w:r[4],h:r[5],f:r[6]||0,cov:CATS[r[1]][2]}))});
 const $=id=>document.getElementById(id);
 const svg=$('plan'),wrap=$('wrap');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -147,7 +138,7 @@ let S=null,sel=null,hist=[],fut=[],ppm=30,show2=true,drag=null,snapV=0.1;
 
 function norm(o){
   const d=D0();if(!o||typeof o!=='object')return d;
-  const L=o.lot||{};const lot={w:+L.w>0?+L.w:16,d:+L.d>0?+L.d:72,recuo:+L.recuo>=0?+L.recuo:5};
+  const L=o.lot||{};const lot={w:+L.w>0?+L.w:20,d:+L.d>0?+L.d:64,recuo:+L.recuo>=0?+L.recuo:5};
   const rooms=Array.isArray(o.rooms)?o.rooms.filter(r=>r&&isFinite(r.x)&&isFinite(r.y)&&r.w>0&&r.h>0).map((r,i)=>({id:String(r.id||'r'+Date.now()+i),name:String(r.name||'Cômodo'),cat:CATS[r.cat]?r.cat:'social',x:+r.x,y:+r.y,w:+r.w,h:+r.h,f:r.f==1?1:0,cov:r.cov?1:0})):d.rooms;
   return {lot,rooms};
 }
@@ -348,7 +339,7 @@ $('copy').addEventListener('click',async()=>{try{await navigator.clipboard.write
 $('impb').addEventListener('click',()=>$('imp').click());
 $('imp').addEventListener('change',async()=>{const f=$('imp').files[0];if(!f)return;try{const o=JSON.parse(await f.text());if(!Array.isArray(o.rooms))throw 0;edit(()=>{S=norm(o);sel=null;});fmsg('Planta importada.');}catch(e){fmsg('Arquivo inválido.');}$('imp').value='';});
 let armed=0;
-$('reset').addEventListener('click',()=>{if(Date.now()-armed>4000){armed=Date.now();$('reset').textContent='Toque de novo para confirmar';setTimeout(()=>{$('reset').textContent='Voltar ao estudo 07';},4000);return;}armed=0;$('reset').textContent='Voltar ao estudo 07';edit(()=>{S=D0();sel=null;});});
+$('reset').addEventListener('click',()=>{if(Date.now()-armed>4000){armed=Date.now();$('reset').textContent='Toque de novo para confirmar';setTimeout(()=>{$('reset').textContent='Voltar ao estudo 08';},4000);return;}armed=0;$('reset').textContent='Voltar ao estudo 08';edit(()=>{S=D0();sel=null;});});
 
 /* ---------- início ---------- */
 function start(h){
