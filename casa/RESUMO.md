@@ -251,3 +251,8 @@ Pedido: biblioteca no lugar da suíte master; suíte master no lugar de bibliote
 - **Casa de máquinas da piscina** x 5–7,5 / y 43–46 (6,85 m², h 2,30, madeira). Contém filtro, bombas, clorador e quadro do lazer. A bomba de calor da piscina fica na laje.
 - **Problemas:** passagem oeste 0,90 m; técnico abaixo de 6 m²; conflito de portas com o serviço; despensa sem janela; bomba de calor sob o beiral.
 - Planta: `estudo-11k-espaco-tecnico.png`.
+
+## Estudo 11l — torres de tomadas na ilha
+
+- Duas torres retráteis (4 tomadas + USB-C, furo Ø100 mm) no tampo da ilha f130, lado de trabalho, nas pontas norte e sul (f679, f680).
+- Precisam de eletroduto pelo contrapiso e circuito próprio de 20 A com DR.

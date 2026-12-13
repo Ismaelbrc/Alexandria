@@ -403,7 +403,7 @@ As condensadoras **não** devem ficar na faixa oeste, sob as janelas.
 | Sistema | Pontos |
 |---|---|
 | Cuba principal | Q/F; **filtro de água** (purificador, ponto F + tomada); **triturador** na cuba (opcional, tomada sob a pia); misturador gourmet |
-| Ilha | Cuba auxiliar Q/F (opcional); **2–3 tomadas** escamoteáveis ou na lateral da ilha (NBR 5410: 1 tomada a cada 3,5 m de bancada); ponto de pendente para as 3 luminárias Tereza |
+| Ilha | Cuba auxiliar Q/F (opcional); **2 torres de tomadas retráteis** (Estudo 11l), cada uma com 4 tomadas 20 A + USB-C, furo Ø100 mm, no lado de trabalho (oeste), a 25 cm da borda e a ~28 cm de cada ponta. Requisitos: modelo com tampa vedada e dreno; eletroduto pelo contrapiso até a ilha (deixar antes do contrapiso); circuito próprio TUE 20 A com DR; manter longe da cuba auxiliar, se houver (≥ 60 cm); ponto de pendente para as 3 luminárias Tereza |
 | Cocção | **Cooktop de indução** com circuito dedicado (32–40 A); **forno + micro-ondas em torre quente**, com circuitos dedicados; **coifa de parede** com duto até o telhado (a nave tem 6 m: o duto é longo, prever motor adequado) |
 | Refrigeração | Geladeira side-by-side: tomada + **ponto de água F** (gelo e água); adega sob a bancada (opcional) |
 | Lava-louças | F + esgoto + tomada dedicada, ao lado da cuba |
