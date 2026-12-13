@@ -153,3 +153,10 @@ Questionar as ideias dele antes de concordar. Nada de elogio vazio. Responder em
 - Entre a biblioteca e o jardim leste, um pano de vidro do piso ao teto de 4,90 m, praticamente a parede inteira.
 - Entre a biblioteca e a sala de TV não há nada: o vão livre de 4,90 m continua.
 - Imagem: estudo-09q-vidros-sala-biblioteca.png.
+
+## Estudo 09r – biblioteca social
+- A parede cheia entre a biblioteca e a reentrância voltou, com 2,80 m de altura. Nela entrou uma estante de madeira de 4,50 × 2,70 m.
+- Continuam o vidro do piso ao teto para o jardim leste e o vão livre de 4,90 m para a sala de TV.
+- Três poltronas em roda, viradas para o jardim. A concentração fica no escritório.
+- Câmera 9: "Biblioteca social (estante e jardim)".
+- Imagem: estudo-09r-biblioteca-social.png.
