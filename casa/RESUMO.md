@@ -75,3 +75,9 @@ Estado em 13/12/2026. Serve para retomar o trabalho em uma conversa nova.
 ## Preferências do dono
 
 Questionar as ideias dele antes de concordar. Nada de elogio vazio. Responder em português.
+
+## Estudo 09h – fachada frontal sem janelas
+- Janela alta do banho 2 saiu da fachada frontal e foi para a parede leste (jardim de inverno).
+- Janela do quarto 2 ajustada para ficar só no quarto (parede leste, jardim).
+- Vidro alto do hall na fachada removido. Na frente resta só a porta de entrada.
+- Imagens: estudo-09h-planta-frente.png, estudo-09h-fachada-cega.png.
