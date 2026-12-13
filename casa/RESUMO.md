@@ -131,3 +131,11 @@ Questionar as ideias dele antes de concordar. Nada de elogio vazio. Responder em
 - Imagem: estudo-09n-beiral-120.png.
 - Câmeras novas: 6 "Chegada na reentrância → sala" e 7 "Reentrância (canto NE) → biblioteca e sala".
 - Imagens: estudo-09n-chegada-reentrancia.png e estudo-09n-reentrancia-biblioteca-sala.png.
+
+## Estudo 09o – reentrância integrada, coberta de vidro
+- Os vidros entre a sala e a reentrância e entre a biblioteca e a reentrância foram trocados por vãos livres, sem porta: 4,00 e 4,20 m de largura, 2,80 m de altura.
+- Reentrância coberta de vidro sobre vigas de aço a cerca de 3 m de altura, entre os beirais da suíte master e do bloco da biblioteca.
+- Muro na divisa leste também no trecho da reentrância.
+- Editor v20: reentrância cov 1.
+- Imagem: estudo-09o-reentrancia-integrada-vidro.png.
+- Em análise: recuar a casa 5 m. O lote tem 20 m de largura e a casa já ocupa tudo, de x 0 a 20.

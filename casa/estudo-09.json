@@ -44,7 +44,7 @@
    "f": 0,
    "h": 10.5,
    "id": "r3",
-   "name": "Jardim de inverno (frente)",
+   "name": "Jardim de inverno leste (verde + corredor 90 cm)",
    "w": 2.5,
    "x": 17.5,
    "y": 5
@@ -121,7 +121,7 @@
    "f": 0,
    "h": 5,
    "id": "r11",
-   "name": "Biblioteca (aberta p/ reentrância)",
+   "name": "Biblioteca (vão livre p/ reentrância)",
    "w": 4.5,
    "x": 13,
    "y": 10.5
@@ -161,11 +161,11 @@
   },
   {
    "cat": "verde",
-   "cov": 0,
+   "cov": 1,
    "f": 0,
    "h": 4.5,
    "id": "r15",
-   "name": "Reentrância verde",
+   "name": "Reentrância verde (coberta de vidro, integrada sem portas)",
    "w": 7,
    "x": 13,
    "y": 15.5
@@ -359,5 +359,5 @@
   }
  ],
  "v": 1,
- "savedAt": "2026-12-13T12:00:00Z"
+ "savedAt": "2026-12-13T14:00:00Z"
 }
