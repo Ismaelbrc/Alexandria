@@ -177,3 +177,17 @@ Questionar as ideias dele antes de concordar. Nada de elogio vazio. Responder em
 - Escada externa de aço na face norte da oficina: 18 degraus, espelho de 17,8 cm, piso de 23,3 cm e patamar. O escritório ganhou porta nova na parede norte; a janela norte foi reduzida para 2,50 m.
 - Editor v21 sincronizado.
 - Imagens: estudo-10-planta-recuo.png, estudo-10-rua-garagem-coberta.png e estudo-10-escada-escritorio.png.
+
+## Estudo 10b – biblioteca com pé-direito duplo e escada em L
+- Biblioteca com 6 m de pé-direito, telhado próprio de duas águas e cumeeira N-S; o telhado do quarto 2 e do banho 2 ficou separado.
+  - Paredes da biblioteca elevadas a 6 m.
+  - A abertura para a sala de TV ocupa a altura toda; só a viga de aço de 30 cm cruza a 3 m. O vidro alto acima da viga foi removido.
+  - Estante de 4,50 × 5,60 m na parede da reentrância (pede escada de biblioteca em trilho).
+- Escada do escritório em L, com pisada de 28 cm e espelho de 17,8 cm:
+  - lance 1 de 12 degraus, saindo do quintal em direção à oficina;
+  - patamar no canto;
+  - lance 2 de 6 degraus junto à parede norte;
+  - patamar superior.
+- Porta do escritório reposicionada; a janela norte foi para x 2,65 a 4,85 m.
+- Câmeras 11 (escada) e 12 (biblioteca).
+- Imagens: estudo-10b-escada-L-escritorio.png e estudo-10b-biblioteca-pe-direito-duplo.png.
