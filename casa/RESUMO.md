@@ -59,6 +59,19 @@ Estado em 13/12/2026. Serve para retomar o trabalho em uma conversa nova.
 - **Ponto aberto:** para chegar à suíte é preciso passar pela reentrância, que é descoberta. Falta definir uma passarela coberta ou pergolado com vidro para os dias de chuva, ou fazer a reentrância parcialmente coberta.
 - **Ponto aberto:** a cabeceira da cama fica na parede comum com a sala, o que pede isolamento acústico (drywall duplo com lã ou alvenaria).
 
+## Estudo 09c — pé-direito duplo, materiais e telhado (pedido do dono)
+
+- **Planta base confirmada pelo dono:** C (estudo 09).
+- **Integração:** hall, sala de TV, estar e jantar e cozinha (agora uma só, de 4,5 × 8 m) formam um único espaço integrado, com pé-direito de 6 m. A cozinha de apoio fechada saiu.
+- **Telhado:** cerâmico, com 18° de inclinação (cerca de 32%).
+  - Duas águas na nave central (eave a 6 m), na cozinha e nas faixas de quartos.
+  - Uma água só nas alas (churrasqueira, escritório, hóspede), caindo para dentro do lote, para não jogar água no vizinho.
+- **Materiais:** madeira nas paredes externas e na nave, paredes internas claras, piso de madeira no social. Há também uma marquise de aço com brise de madeira sobre o deck e vidros altos na frente do hall, no fundo da sala e na cozinha.
+- **Alertas:**
+  - Madeira em tudo escureceu o interior.
+  - Telha cerâmica aparente junto com madeira deixa a casa com cara de casa de fazenda, e o aço e o vidro quase não aparecem.
+  - O vidro alto do fundo fica virado para o norte, que em Goiânia pega sol o dia inteiro.
+
 ## Preferências do dono
 
 Questionar as ideias dele antes de concordar. Nada de elogio vazio. Responder em português.
