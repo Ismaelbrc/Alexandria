@@ -7,25 +7,25 @@
  "rooms": [
   {
    "cat": "garagem",
-   "cov": 0,
+   "cov": 1,
    "f": 0,
    "h": 5,
    "id": "r1",
-   "name": "Garagem 3 vagas (descoberta, no recuo)",
-   "w": 9,
-   "x": 11,
-   "y": 0
+   "name": "Garagem coberta 3 vagas (fora do recuo)",
+   "w": 8.5,
+   "x": 11.5,
+   "y": 5
   },
   {
-   "cat": "circ",
-   "cov": 1,
+   "cat": "verde",
+   "cov": 0,
    "f": 0,
-   "h": 3,
+   "h": 5,
    "id": "r34",
-   "name": "Passeio sob marquise em balanço 3 m",
-   "w": 1.5,
-   "x": 9.5,
-   "y": 2
+   "name": "Jardim frontal aberto + acesso de veículos (recuo 5 m)",
+   "w": 20,
+   "x": 0,
+   "y": 0
   },
   {
    "cat": "externo",
@@ -36,7 +36,7 @@
    "name": "Jardim oeste / serviço",
    "w": 2.5,
    "x": 0,
-   "y": 5
+   "y": 10
   },
   {
    "cat": "verde",
@@ -44,10 +44,10 @@
    "f": 0,
    "h": 10.5,
    "id": "r3",
-   "name": "Jardim de inverno leste (verde + corredor 90 cm)",
+   "name": "Jardim de inverno leste (verde + corredor 90 cm coberto de vidro)",
    "w": 2.5,
    "x": 17.5,
-   "y": 5
+   "y": 10
   },
   {
    "cat": "verde",
@@ -58,7 +58,7 @@
    "name": "Jardim de inverno (fundo)",
    "w": 2.5,
    "x": 17.5,
-   "y": 20
+   "y": 25
   },
   {
    "cat": "circ",
@@ -69,7 +69,7 @@
    "name": "Hall de entrada (pé-direito duplo)",
    "w": 6,
    "x": 7,
-   "y": 5
+   "y": 10
   },
   {
    "cat": "banho",
@@ -80,7 +80,7 @@
    "name": "Banho + armário 4",
    "w": 4.5,
    "x": 2.5,
-   "y": 5
+   "y": 10
   },
   {
    "cat": "intimo",
@@ -91,7 +91,7 @@
    "name": "Quarto 4",
    "w": 4.5,
    "x": 2.5,
-   "y": 7
+   "y": 12
   },
   {
    "cat": "intimo",
@@ -102,7 +102,7 @@
    "name": "Quarto 3",
    "w": 4.5,
    "x": 2.5,
-   "y": 10.5
+   "y": 15.5
   },
   {
    "cat": "banho",
@@ -113,7 +113,7 @@
    "name": "Banho + armário 3",
    "w": 4.5,
    "x": 2.5,
-   "y": 14
+   "y": 19
   },
   {
    "cat": "social",
@@ -121,10 +121,10 @@
    "f": 0,
    "h": 5,
    "id": "r11",
-   "name": "Biblioteca (vão livre p/ reentrância)",
+   "name": "Biblioteca social (aberta p/ sala de TV, estante na parede da reentrância, vidro p/ jardim)",
    "w": 4.5,
    "x": 13,
-   "y": 10.5
+   "y": 15.5
   },
   {
    "cat": "intimo",
@@ -135,7 +135,7 @@
    "name": "Quarto 2",
    "w": 4.5,
    "x": 13,
-   "y": 7
+   "y": 12
   },
   {
    "cat": "banho",
@@ -146,7 +146,7 @@
    "name": "Banho + armário 2",
    "w": 4.5,
    "x": 13,
-   "y": 5
+   "y": 10
   },
   {
    "cat": "social",
@@ -154,10 +154,10 @@
    "f": 0,
    "h": 6,
    "id": "r14",
-   "name": "Sala de TV (pé-direito duplo, TV na parede leste)",
+   "name": "Sala de TV (pé-direito duplo, TV na parede oeste)",
    "w": 6,
    "x": 7,
-   "y": 10
+   "y": 15
   },
   {
    "cat": "verde",
@@ -165,10 +165,10 @@
    "f": 0,
    "h": 4.5,
    "id": "r15",
-   "name": "Reentrância verde (coberta de vidro, integrada sem portas)",
+   "name": "Reentrância verde (coberta de vidro, porta de vidro p/ sala)",
    "w": 7,
    "x": 13,
-   "y": 15.5
+   "y": 20.5
   },
   {
    "cat": "banho",
@@ -179,7 +179,7 @@
    "name": "Closet master (entrada pela reentrância)",
    "w": 2,
    "x": 13,
-   "y": 20
+   "y": 25
   },
   {
    "cat": "banho",
@@ -190,7 +190,7 @@
    "name": "Banho master",
    "w": 2.5,
    "x": 15,
-   "y": 20
+   "y": 25
   },
   {
    "cat": "intimo",
@@ -201,7 +201,7 @@
    "name": "Quarto master",
    "w": 4.5,
    "x": 13,
-   "y": 25
+   "y": 30
   },
   {
    "cat": "banho",
@@ -212,7 +212,7 @@
    "name": "Lavabo",
    "w": 2.5,
    "x": 4.5,
-   "y": 16
+   "y": 21
   },
   {
    "cat": "servico",
@@ -223,7 +223,7 @@
    "name": "Despensa",
    "w": 2,
    "x": 2.5,
-   "y": 16
+   "y": 21
   },
   {
    "cat": "servico",
@@ -234,7 +234,7 @@
    "name": "Área de serviço",
    "w": 4.5,
    "x": 2.5,
-   "y": 18.5
+   "y": 23.5
   },
   {
    "cat": "social",
@@ -245,7 +245,7 @@
    "name": "Cozinha integrada (pé-direito duplo)",
    "w": 4.5,
    "x": 2.5,
-   "y": 21
+   "y": 26
   },
   {
    "cat": "social",
@@ -256,7 +256,7 @@
    "name": "Estar + jantar (pé-direito duplo)",
    "w": 6,
    "x": 7,
-   "y": 16
+   "y": 21
   },
   {
    "cat": "social",
@@ -267,7 +267,7 @@
    "name": "Churrasqueira",
    "w": 5,
    "x": 0,
-   "y": 29
+   "y": 34
   },
   {
    "cat": "ala",
@@ -278,7 +278,7 @@
    "name": "Oficina",
    "w": 5,
    "x": 0,
-   "y": 34
+   "y": 39
   },
   {
    "cat": "ala",
@@ -286,10 +286,10 @@
    "f": 1,
    "h": 4,
    "id": "r26",
-   "name": "Escritório",
+   "name": "Escritório (escada externa de aço pelo quintal)",
    "w": 5,
    "x": 0,
-   "y": 34
+   "y": 39
   },
   {
    "cat": "banho",
@@ -300,7 +300,7 @@
    "name": "Banho hóspede",
    "w": 2.5,
    "x": 17.5,
-   "y": 29
+   "y": 34
   },
   {
    "cat": "banho",
@@ -311,7 +311,7 @@
    "name": "Banho piscina",
    "w": 2.5,
    "x": 15,
-   "y": 29
+   "y": 34
   },
   {
    "cat": "intimo",
@@ -322,7 +322,7 @@
    "name": "Quarto hóspede",
    "w": 5,
    "x": 15,
-   "y": 31.5
+   "y": 36.5
   },
   {
    "cat": "externo",
@@ -333,7 +333,7 @@
    "name": "Deck",
    "w": 10,
    "x": 5,
-   "y": 29
+   "y": 34
   },
   {
    "cat": "agua",
@@ -344,20 +344,20 @@
    "name": "Piscina infantil",
    "w": 6,
    "x": 7,
-   "y": 32
+   "y": 37
   },
   {
    "cat": "agua",
    "cov": 0,
    "f": 0,
-   "h": 25,
+   "h": 22,
    "id": "r32",
-   "name": "Raia 25 m",
+   "name": "Raia 22 m",
    "w": 2.5,
    "x": 8.75,
-   "y": 36
+   "y": 41
   }
  ],
  "v": 1,
- "savedAt": "2026-12-13T14:00:00Z"
+ "savedAt": "2026-12-13T15:00:00Z"
 }

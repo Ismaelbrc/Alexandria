@@ -166,3 +166,14 @@ Questionar as ideias dele antes de concordar. Nada de elogio vazio. Responder em
   - uma viga de aço perfil I de 30 cm a 3,00 m de altura;
   - vidro alto de 4,90 × 2,65 m acima dela, até o topo da parede da nave.
 - Imagem: estudo-09s-viga-aco-vidro-alto.png.
+
+## Estudo 10 – casa recuada 5 m, garagem coberta e escada do escritório
+- A casa inteira foi deslocada 5 m para o fundo. A frente da casa fica agora a 10 m da rua.
+- Recuo de 5 m: jardim aberto, com pisantes até a porta do hall e acesso de veículos em piso drenante. A marquise em balanço, as mãos-francesas e o pilar foram removidos.
+- Garagem coberta para 3 vagas, fora do recuo: 8,5 × 5 m, de x 11,5 a 20 m e y 5 a 10 m.
+  - Estrutura: laje de aço com forro de madeira a 2,80 m, viga e 3 pilares de aço.
+  - Saída: a garagem desemboca no corredor de 90 cm, agora coberto de vidro em toda a extensão, até a reentrância. O caminho do carro à casa é todo coberto.
+- Raia reduzida de 25 para 22 m (y 41 a 63), com 1 m livre até a divisa do fundo.
+- Escada externa de aço na face norte da oficina: 18 degraus, espelho de 17,8 cm, piso de 23,3 cm e patamar. O escritório ganhou porta nova na parede norte; a janela norte foi reduzida para 2,50 m.
+- Editor v21 sincronizado.
+- Imagens: estudo-10-planta-recuo.png, estudo-10-rua-garagem-coberta.png e estudo-10-escada-escritorio.png.
