@@ -204,3 +204,8 @@ Questionar as ideias dele antes de concordar. Nada de elogio vazio. Responder em
   - forrações.
 - Editor v22.
 - Imagens: estudo-10c-rua-jardim-frontal.png e estudo-10c-planta-frente.png.
+
+## Estudo 10d – limpeza da biblioteca
+- Removida a porta antiga que sobrou no vão livre entre a sala de TV e a biblioteca.
+- O "forro" era o beiral do telhado do quarto 2, que avançava 60 cm para dentro da biblioteca a cerca de 2,80 m. O telhado foi refeito para o beiral terminar na parede da biblioteca.
+- Imagem: estudo-10d-biblioteca-sem-forro-porta.png.
