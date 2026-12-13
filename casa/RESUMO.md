@@ -281,3 +281,11 @@ Pedido: biblioteca no lugar da suíte master; suíte master no lugar de bibliote
 - **Porta cozinha → serviço (f86):** de 80 para 90 cm. Livre até a geladeira: ~96 cm.
 - **Pendente:** folga lateral de ~1 cm entre a geladeira e o painel. Confirmar com o modelo escolhido a folga exigida para ventilação e abertura das portas a 90°.
 - Render: `estudo-11o-coluna-geladeira.png`.
+
+## Estudo 11p — radier elevado e concreto polido
+
+- **Fundação:** radier de concreto armado sobre aterro compactado, ~45 cm acima do terreno (a confirmar). Barreira de vapor e tratamento anticupim.
+- **Piso:** concreto polido em todos os ambientes internos, garagem incluída (22 ambientes alterados no 3D). A churrasqueira fica em porcelanato antiderrapante.
+- A elevação **ainda não foi modelada em altura** no 3D: o modelo continua com piso a ±0.
+- Detalhes, riscos e pré-requisitos estão no memorial (6.3, 6.3.1 e pendência 17).
+- Planta: `estudo-11p-planta.png`.

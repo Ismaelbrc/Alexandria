@@ -314,15 +314,37 @@ Todas as janelas ficam a 2,50 m da divisa oeste, acima do mínimo de 1,50 m (LC 
 
 ### 6.3 Pisos
 
-| Ambientes | Piso |
-|---|---|
-| Ambientes sociais e quartos | Madeira |
-| Banhos e serviço | Porcelanato 60 × 60, cor clara |
-| Cozinha | Porcelanato 90 × 90, cor areia |
-| Garagem | Concreto |
-| Acesso de veículos | Piso drenante |
-| Deck | Madeira |
-| Caminho do jardim | Pedrisco com pisantes |
+**Concreto polido em toda a casa.** É o próprio radier, polido: casa principal, ala de hóspedes, oficina, garagem e espaços técnicos. Tom cinza-claro quente.
+
+| Ambientes | Piso | Observação |
+|---|---|---|
+| Sociais, quartos, cozinha, serviço | Concreto polido (radier), selador e endurecedor de superfície | Juntas serradas a cada 3–4 m, alinhadas com paredes e soleiras, desenhadas antes da concretagem |
+| Banhos | Concreto polido | Polimento menos fino (antiderrapante R10/R11, ou tratamento químico) no box e na área molhada; box rebaixado e com caimento moldado na concretagem |
+| Garagem | Concreto polido | Mesma laje, com caimento para ralo/grelha na porta |
+| Churrasqueira (coberta externa) | Porcelanato 90 × 90 areia, antiderrapante | Mantido: área externa molhável |
+| Acesso de veículos | Piso drenante | |
+| Deck | Madeira | |
+| Caminho do jardim | Pedrisco com pisantes | |
+
+### 6.3.1 Fundação: radier elevado
+
+- **Radier de concreto armado** apoiado em aterro compactado, **elevado ~45 cm acima do terreno natural** (cota a confirmar com o levantamento topográfico).
+- Lona/barreira de vapor sob a laje e tratamento anticupim.
+- Saia perimetral (borda do radier) aparente, ou revestida com a mesma pedra da fachada.
+- **Toda a infraestrutura embutida no piso é definitiva e deve ser posicionada antes da concretagem:**
+  - esgoto, com caimento;
+  - água;
+  - eletrodutos das ilhas e torres de tomada;
+  - tomadas de piso;
+  - ralos, rebaixos de box, aquecimento e drenos de ar-condicionado.
+
+  Usar gabarito topográfico e fazer conferência fotográfica antes de concretar.
+- Consequências da elevação:
+  - degraus ou rampas em todas as portas para o exterior (deck, jardins, reentrância, serviço);
+  - rampa ou desnível na garagem;
+  - a piscina e o deck precisam ser cotados em relação ao novo nível;
+  - a elevação ajuda o caimento do esgoto até a rua.
+- **Pré-requisito:** sondagem SPT. Goiânia tem trechos de argila porosa colapsível, onde o radier pode não ser a solução adequada sem tratamento do solo.
 
 ### 6.4 Estrutura (a definir pelo engenheiro)
 
@@ -393,6 +415,13 @@ Em ordem de importância:
 14. **O espaço técnico estreita o jardim oeste para 0,90 m** e tem só 5,74 m². A porta dele conflita com a porta do serviço.
 15. **A despensa ficou sem janela.** Precisa de grelha de ventilação ou exaustor.
 16. **A bomba de calor sobre o espaço técnico fica sob o beiral.** Garantir saída de ar livre ou mover para a laje da garagem.
+17. **Radier com concreto polido:**
+    - fissuras de retração são esperadas, por isso as juntas precisam de projeto;
+    - o piso fica exposto durante toda a obra e precisa de proteção;
+    - ponto hidráulico ou elétrico esquecido no piso não tem correção sem quebra;
+    - a acústica fica dura no pé-direito duplo: concreto, vidro e paredes lisas pedem tapetes e painéis absorventes;
+    - nos banhos, o piso escorrega se o polimento não for tratado;
+    - depende de sondagem do solo.
 
 ---
 
