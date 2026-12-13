@@ -12,7 +12,7 @@
    "h": 5,
    "id": "r1",
    "name": "Garagem fechada 3 vagas (portão ripado, fora do recuo)",
-   "w": 9,
+   "w": 8.05,
    "x": 10,
    "y": 5
   },
@@ -33,9 +33,9 @@
    "f": 0,
    "h": 10,
    "id": "r35",
-   "name": "Entrada principal de pedestres (leste, ao lado da garagem)",
-   "w": 1,
-   "x": 19,
+   "name": "Entrada principal de pedestres 1,80 m (leste, ao lado da garagem)",
+   "w": 1.95,
+   "x": 18.05,
    "y": 0
   },
   {
@@ -132,7 +132,7 @@
    "f": 0,
    "h": 9,
    "id": "r11",
-   "name": "Biblioteca social pé-direito duplo (antiga suíte master; aberta p/ estar e reentrância)",
+   "name": "Biblioteca social pé-direito duplo (pano de vidro p/ jardim de inverno; estante na parede da reentrância; aberta p/ estar)",
    "w": 4.5,
    "x": 13,
    "y": 25
@@ -165,7 +165,7 @@
    "f": 0,
    "h": 6,
    "id": "r14",
-   "name": "Sala de TV (pé-direito duplo; parede p/ suíte master)",
+   "name": "Sala de TV (pé-direito duplo; TV na parede do quarto 2)",
    "w": 6,
    "x": 7,
    "y": 15
@@ -176,7 +176,7 @@
    "f": 0,
    "h": 4.5,
    "id": "r15",
-   "name": "Reentrância verde (coberta de vidro, porta de vidro p/ sala)",
+   "name": "Reentrância verde (vidro controle solar, abertura permanente 2,4 m com pau-ferro atravessando a cobertura; porta de vidro p/ sala)",
    "w": 7,
    "x": 13,
    "y": 20.5

@@ -228,3 +228,18 @@ Pedido: biblioteca no lugar da suíte master; suíte master no lugar de bibliote
 - Biblioteca (x 13–17,5, y 25–34): 4,5 × 9 m, aberta p/ estar e reentrância.
 - Hall eliminado: corredor 1,20 m (acesso ao Quarto 4, que abria no hall) + Quarto 2 (2,8 × 5) + banho/armário 2 (atrás da garagem).
 - Pendências: porta garagem → casa (caía no hall), quarto master na parede da TV, privacidade da master no caminho de entrada, 3D ainda não alterado.
+
+### Estudo 11 — modelado no 3D (troca de ambientes)
+- Suíte master na frente leste (banho → closet → quarto, porta p/ sala de TV); biblioteca 40 m² no fundo leste, aberta p/ estar por vão de 6 m com viga de aço; antigo hall vira corredor 1,20 + Quarto 2 + banho 2. Porta garagem → casa passa a ser lateral, p/ o caminho de pedestres.
+
+### Estudo 11b a 11j — ajustes
+- 11b: entrada de pedestres 1,80 m; garagem 8,05 m; portão 7,40 m.
+- 11c: TV na parede do quarto 2, sofá em L de frente.
+- 11d: biblioteca com pano de vidro p/ jardim de inverno; porta p/ reentrância vira parede com estante.
+- 11e: brise vertical de madeira (29 lâminas 35 × 6 cm a cada 30 cm).
+- 11f: reentrância com abertura permanente 2,4 × 3,7 m e pau-ferro atravessando a cobertura; vidro de controle solar FS 0,30.
+- 11g: nave com cumeeira N-S contínua (estar + sala de TV); frente (quarto 2, corredor, banho 2) com telhado baixo a 3 m; muxarabi e vidro alto do antigo hall removidos.
+- 11h: telhados da master e biblioteca em uma água p/ o jardim leste, no mesmo plano da água leste da nave (parede leste 4,54 m; vidro 4,40; estante 4,30).
+- 11i: faixa alta sobre a TV (2 × 2,80 × 1,70 a 4,20 m) em laminado leitoso, basculante motorizada; faixa superior do vidro norte do estar basculante.
+- 11j: tubos de luz no banho 2 e no corredor; forro de madeira clara inclinado na nave, biblioteca e quarto master.
+- Editor: v28. Memorial descritivo completo em MEMORIAL-DESCRITIVO.md.
