@@ -130,12 +130,12 @@
       "cat": "social",
       "cov": 1,
       "f": 0,
-      "h": 9,
+      "h": 6,
       "id": "r11",
-      "name": "Biblioteca social pé-direito duplo (pano de vidro p/ jardim de inverno; estante na parede da reentrância; aberta p/ estar)",
+      "name": "Cozinha integrada pé-direito duplo (ilha com torres; bancada sob janela leste com brise; porta p/ churrasqueira)",
       "w": 4.5,
       "x": 13,
-      "y": 25
+      "y": 28
     },
     {
       "cat": "intimo",
@@ -231,7 +231,7 @@
       "f": 0,
       "h": 2.5,
       "id": "r20",
-      "name": "Despensa",
+      "name": "Depósito 2 (antiga despensa)",
       "w": 2,
       "x": 2.5,
       "y": 21
@@ -242,7 +242,7 @@
       "f": 0,
       "h": 2.5,
       "id": "r21",
-      "name": "Área de serviço",
+      "name": "Depósito / rouparia (antigo serviço; acesso pelo jardim oeste)",
       "w": 4.5,
       "x": 2.5,
       "y": 23.5
@@ -253,7 +253,7 @@
       "f": 0,
       "h": 8,
       "id": "r22",
-      "name": "Cozinha integrada (pé-direito duplo)",
+      "name": "Biblioteca social pé-direito duplo (estante na parede oeste; vidro alto norte; aberta p/ estar)",
       "w": 4.5,
       "x": 2.5,
       "y": 26
@@ -270,15 +270,15 @@
       "y": 21
     },
     {
-      "cat": "social",
+      "cat": "intimo",
       "cov": 1,
       "f": 0,
-      "h": 5,
+      "h": 3,
       "id": "r24",
-      "name": "Churrasqueira",
+      "name": "Quarto hóspede (janela p/ deck)",
       "w": 5,
       "x": 0,
-      "y": 34
+      "y": 36
     },
     {
       "cat": "ala",
@@ -303,15 +303,15 @@
       "y": 39
     },
     {
-      "cat": "banho",
+      "cat": "servico",
       "cov": 1,
       "f": 0,
       "h": 2.5,
       "id": "r27",
-      "name": "Banho hóspede",
+      "name": "Depósito churrasqueira / lenha / freezer",
       "w": 2.5,
       "x": 17.5,
-      "y": 34
+      "y": 37.5
     },
     {
       "cat": "banho",
@@ -319,21 +319,21 @@
       "f": 0,
       "h": 2.5,
       "id": "r28",
-      "name": "Banho piscina",
+      "name": "Banho piscina (pelo deck)",
       "w": 2.5,
       "x": 15,
-      "y": 34
+      "y": 37.5
     },
     {
-      "cat": "intimo",
+      "cat": "social",
       "cov": 1,
       "f": 0,
       "h": 3.5,
       "id": "r29",
-      "name": "Quarto hóspede",
+      "name": "Churrasqueira (aberta p/ deck; porta p/ cozinha)",
       "w": 5,
       "x": 15,
-      "y": 36.5
+      "y": 34
     },
     {
       "cat": "externo",
@@ -400,6 +400,50 @@
       "w": 2.5,
       "x": 5,
       "y": 43
+    },
+    {
+      "cat": "servico",
+      "cov": 1,
+      "f": 0,
+      "h": 3,
+      "id": "r39",
+      "name": "Despensa",
+      "w": 2,
+      "x": 13,
+      "y": 25
+    },
+    {
+      "cat": "servico",
+      "cov": 1,
+      "f": 0,
+      "h": 3,
+      "id": "r40",
+      "name": "Área de serviço (porta p/ jardim leste fundo / varal)",
+      "w": 2.5,
+      "x": 15,
+      "y": 25
+    },
+    {
+      "cat": "banho",
+      "cov": 1,
+      "f": 0,
+      "h": 2,
+      "id": "r41",
+      "name": "Banho hóspede",
+      "w": 2.5,
+      "x": 0,
+      "y": 34
+    },
+    {
+      "cat": "circ",
+      "cov": 1,
+      "f": 0,
+      "h": 2,
+      "id": "r42",
+      "name": "Hall hóspede + armário (entrada pelo deck)",
+      "w": 2.5,
+      "x": 2.5,
+      "y": 34
     }
   ],
   "v": 1,

@@ -289,3 +289,36 @@ Pedido: biblioteca no lugar da suíte master; suíte master no lugar de bibliote
 - A elevação **ainda não foi modelada em altura** no 3D: o modelo continua com piso a ±0.
 - Detalhes, riscos e pré-requisitos estão no memorial (6.3, 6.3.1 e pendência 17).
 - Planta: `estudo-11p-planta.png`.
+
+## Estudo 11q — troca de alas: cozinha ↔ biblioteca, churrasqueira ↔ hóspede (3D + editor v30)
+
+**Leste (x 13–17,5)**
+- **Cozinha integrada** em y 28–34 (27 m²), pé-direito duplo sob o telhado de uma água:
+  - bancada de 5,8 m na parede leste, sob a janela (peitoril 1,10 até 4,40, com o brise vertical mantido);
+  - cuba sob a janela; cooktop e coifa no canto norte, fora do vidro;
+  - ilha de 2,20 m com 2 torres de tomadas e os 3 pendentes;
+  - geladeira de 91 cm na parede sul;
+  - vão livre de 5 m para o estar;
+  - janela para o deck (passa-prato);
+  - porta de vidro de 1,60 m para a churrasqueira.
+- **Despensa** (6 m²) e **serviço** (7,5 m²) em y 25–28. O serviço tem porta para o jardim leste fundo (varal). A parede entre a cozinha e o serviço acompanha o telhado.
+- **Churrasqueira** em x 15–20 / y 34–37,5 (17,5 m²): vão de 3,30 m aberto para o deck, churrasqueira e bancada com cuba na parede leste, porta para a cozinha. No fundo ficam o banho piscina (porta para o deck) e o depósito (lenha/freezer).
+
+**Oeste**
+- **Biblioteca** em x 2,5–7 / y 26–34 (36 m²), aberta para o estar:
+  - 8 estantes na parede oeste;
+  - janelas oeste removidas;
+  - luz pelo vidro alto norte e pelo estar.
+- O antigo serviço e a antiga despensa viraram **depósito/rouparia** e **depósito 2**, com acesso pelo jardim oeste.
+- **Quarto de hóspede** em x 0–5 / y 36–39 (15 m²), com janela para o deck. Banho (5 m²) e hall com armário (5 m²), com entrada pelo deck.
+- A porta oficina ↔ churrasqueira foi removida. A oficina mantém a porta de correr para a piscina.
+- O espaço técnico **ficou a oeste**, junto aos banhos dos quartos 3 e 4.
+
+**Problemas**
+- A cozinha encolheu de 36 para 27 m² e perdeu os armários superiores, porque a parede leste é toda janela.
+- O hóspede tem área menor (15 m² em vez de 17,5).
+- A churrasqueira caiu de 25 para 17,5 m².
+- O vidro alto norte da biblioteca pode ficar sombreado pelo telhado do hóspede.
+- Varal no jardim de inverno leste.
+
+Renders: `estudo-11q-planta.png`, `estudo-11q-cozinha-leste.png`.

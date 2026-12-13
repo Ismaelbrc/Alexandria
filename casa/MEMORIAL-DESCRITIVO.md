@@ -53,17 +53,21 @@ A frente para a rua é baixa: garagem fechada com portão ripado, telhado baixo 
 | Banho + armário 3 | 9,00 | 3,00 |
 | Sala de TV | 36,00 | duplo: 6,00 no beiral, ~6,90 sob a cumeeira |
 | Estar + jantar | 78,00 | duplo: 6,00 no beiral, ~6,90 sob a cumeeira |
-| Biblioteca social | 40,50 | duplo: 6,00 → 4,54 (inclinado) |
-| Cozinha integrada | 36,00 | duplo |
-| Área de serviço | 11,25 | 3,00 |
-| Despensa | 5,00 | 3,00 |
+| Cozinha integrada (leste, antiga biblioteca) | 27,00 | duplo: 6,00 → 4,54 (inclinado) |
+| Despensa (leste) | 6,00 | 3,00 |
+| Área de serviço (leste) | 7,50 | 3,00 |
+| Biblioteca social (oeste, antiga cozinha) | 36,00 | duplo |
+| Depósito / rouparia (oeste, antigo serviço) | 11,25 | 3,00 |
+| Depósito 2 (oeste, antiga despensa) | 5,00 | 3,00 |
 | Lavabo | 6,25 | 3,00 |
-| Churrasqueira (gourmet) | 25,00 | 3,00 |
+| Quarto hóspede (oeste) | 15,00 | 3,00 |
+| Banho hóspede (oeste) | 5,00 | 3,00 |
+| Hall hóspede + armário (oeste) | 5,00 | 3,00 |
 | Oficina (térreo do anexo) | 20,00 | 3,00 |
 | Escritório (2º piso do anexo, piso a +3,20) | 20,00 | 2,80 |
 | Banho piscina | 6,25 | 3,00 |
-| Banho hóspede | 6,25 | 3,00 |
-| Quarto hóspede | 17,50 | 3,00 |
+| Churrasqueira (leste) | 17,50 | 3,00 |
+| Depósito churrasqueira (leste) | 6,25 | 3,00 |
 | Espaço técnico (anexo externo, jardim oeste) | 5,74 | 2,50 |
 | Casa de máquinas da piscina | 6,85 | 2,30 |
 | **Total da casa (sem garagem)** | **≈ 447,34** | |
@@ -74,6 +78,8 @@ A frente para a rua é baixa: garagem fechada com portão ripado, telhado baixo 
 ---
 
 ## 3. Descrição por ambiente
+
+> **Estudo 11q (troca de alas):** a cozinha, o serviço e a despensa foram para o leste, onde ficava a biblioteca. A biblioteca foi para o oeste, onde ficava a cozinha. A churrasqueira foi para o leste, no fundo, onde ficava o quarto de hóspede. O quarto de hóspede foi para o oeste, onde ficava a churrasqueira. As descrições abaixo que ainda citam as posições antigas valem pelo quadro de áreas e pelo RESUMO (Estudo 11q).
 
 ### 3.1 Frente e acessos (y = 0 a 10)
 
