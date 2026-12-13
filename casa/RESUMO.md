@@ -129,3 +129,5 @@ Questionar as ideias dele antes de concordar. Nada de elogio vazio. Responder em
 - Os telhados do hall e da sala/cozinha foram refeitos com beiral de 1,20 m (antes 60 cm). Os telhados das alas continuam com 60 cm.
 - Na frente, o beiral avança 1,20 m sobre o recuo; o art. 69 do Código de Obras permite até 1,50 m.
 - Imagem: estudo-09n-beiral-120.png.
+- Câmeras novas: 6 "Chegada na reentrância → sala" e 7 "Reentrância (canto NE) → biblioteca e sala".
+- Imagens: estudo-09n-chegada-reentrancia.png e estudo-09n-reentrancia-biblioteca-sala.png.
