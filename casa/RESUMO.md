@@ -139,3 +139,10 @@ Questionar as ideias dele antes de concordar. Nada de elogio vazio. Responder em
 - Editor v20: reentrância cov 1.
 - Imagem: estudo-09o-reentrancia-integrada-vidro.png.
 - Em análise: recuar a casa 5 m. O lote tem 20 m de largura e a casa já ocupa tudo, de x 0 a 20.
+
+## Estudo 09p – biblioteca totalmente integrada
+- A biblioteca perdeu a parede para a reentrância: entrou uma viga de aço a 2,80 m e ficou só a empena acima dela.
+- Vão livre de 4,90 × 3,00 m entre a sala de TV e a biblioteca. A parede alta da nave continua acima do vão.
+- A TV e o rack foram para a parede oeste da sala de TV, entre o hall e a porta do quarto 3. O sofá foi girado para essa parede.
+- Câmera 8: "Sala de TV → biblioteca e reentrância".
+- Imagem: estudo-09p-biblioteca-integrada.png.
