@@ -89,3 +89,8 @@ Questionar as ideias dele antes de concordar. Nada de elogio vazio. Responder em
 - Cobertura com pilares no recuo removida. Entrou uma marquise em balanço de 3 m, aço com forro de madeira, altura livre de 3 m (LC 364/2023, art. 95).
 - Vagas descobertas no recuo (art. 110 §2). Editor: garagem cov 0, passeio coberto só nos 3 m da marquise.
 - Imagem: estudo-09i-fachada-ripado-marquise.png.
+
+## Estudo 09j – marquise até a divisa leste
+- Marquise estendida de 10,50 m para 13,00 m de fachada (x 7 a 20 m), sempre com 3 m de balanço.
+- Na frente do jardim leste não há parede para ancorar a marquise. Entraram um pilar e uma viga de aço no alinhamento da fachada, fora do recuo.
+- Imagem: estudo-09j-marquise-ate-divisa-leste.png.
