@@ -1,0 +1,39 @@
+# Casa em U: resumo do projeto
+
+Estado em 13/12/2026. Serve para retomar o trabalho em uma conversa nova.
+
+## Onde estão as coisas
+
+- **Editor de planta (planta oficial):** https://claude.ai/artifact/6gSejzAwKBMKjx3wLCL6Fz
+  - A planta fica salva no banco do artifact, no documento `plans/main`. Ela é lida com `db_get`.
+  - O código está em `casa/editor/index.html`.
+- **Estudos anteriores (imagens):** `casa/estudo-01` a `estudo-08`.
+- **Esboços originais:** `casa/esboco-01-original.jpg` e `casa/esboco-02-formato-U.jpg`.
+
+## Decisões tomadas
+
+- **Terreno:** Goiânia, ainda não comprado. Estudo atual com 20 × 64 m. A rua fica na frente (embaixo na planta). A esquerda é o oeste (sol da tarde) e o fundo é o norte.
+- **Recuo frontal:** 5 m, como premissa. A regra para garagem coberta no recuo ainda não foi confirmada na prefeitura (LC 349/2022 e Código de Obras LC 364/2023).
+- **Casa:** térrea, em U, "ampla". A área coberta atual é de ~435 m² (antes eram 390 m²; o dono aceitou 375 a 390 m² até o estudo 07).
+- **Frente:** hall de 4,80 × 5,00 m e biblioteca à direita, de frente para o jardim de inverno.
+- **Centro:** sala de TV, depois a sala de estar e jantar de 6 × 13 m, aberta para a piscina.
+- **Quartos:** dois à esquerda (3 e 4) e dois à direita (2 e master). A master fica no fundo à direita: quarto de 4 × 4,5 m, mais banho e closet.
+- **Cozinha:** no fundo à esquerda, ao lado da churrasqueira. Área de serviço, despensa e lavabo ficam à esquerda.
+- **Reentrância verde:** no meio do lado direito, ligada ao jardim de inverno.
+- **Alas do U:**
+  - Esquerda: churrasqueira e oficina, com o escritório de 18 a 20 m² no 2º pavimento.
+  - Direita: quarto de hóspede, banho de hóspede e banho da piscina.
+- **Piscina:** área infantil junto ao deck, depois a raia de 25 m. Jardim no fundo do terreno.
+- **Garagem:** 3 carros, no recuo, à direita.
+
+## Pontos em aberto
+
+- O terreno de 20 m de largura é viável? Ele foi necessário para ter quartos dos dois lados.
+- Quartos 3 e 4 no lado oeste: precisam de jardim, árvore ou pergolado e brise.
+- A master fica vizinha da sala e do deck, o que traz barulho.
+- "Hall com 4 slots": o pedido não foi entendido e falta esclarecer com o dono.
+- Próximo passo: paredes, portas e janelas, 3D e render. A ferramenta preferida é o 3D New Era AI, pelo conector `https://mcp.3dneweraai.com/mcp`. A alternativa é o openPlan3D, importando um JSON.
+
+## Preferências do dono
+
+Questionar as ideias dele antes de concordar. Nada de elogio vazio. Responder em português.
