@@ -146,3 +146,10 @@ Questionar as ideias dele antes de concordar. Nada de elogio vazio. Responder em
 - A TV e o rack foram para a parede oeste da sala de TV, entre o hall e a porta do quarto 3. O sofá foi girado para essa parede.
 - Câmera 8: "Sala de TV → biblioteca e reentrância".
 - Imagem: estudo-09p-biblioteca-integrada.png.
+
+## Estudo 09q – fechamentos de vidro
+- Entre a sala e a reentrância, que agora é a entrada, entrou uma porta de vidro de correr de 4,30 × 2,80 m.
+- Entre a biblioteca e a reentrância, um pano de vidro de correr de 4,40 × 2,80 m.
+- Entre a biblioteca e o jardim leste, um pano de vidro do piso ao teto de 4,90 m, praticamente a parede inteira.
+- Entre a biblioteca e a sala de TV não há nada: o vão livre de 4,90 m continua.
+- Imagem: estudo-09q-vidros-sala-biblioteca.png.
