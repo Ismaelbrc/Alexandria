@@ -273,3 +273,11 @@ Pedido: biblioteca no lugar da suíte master; suíte master no lugar de bibliote
 - **Base reorganizada:** porta (64), gaveteiro (64), gaveteiro (80), **fogão 60**, gaveteiro (75), gaveteiro (65), **cuba 80**, portas (65 + 68 + 66,5). São 4 gaveteiros: 2 de cada lado do fogão, o segundo encostado na cuba.
 - Tampo contínuo de 6,90 m.
 - Render: `estudo-11n-cozinha-gaveteiros.png`.
+
+## Estudo 11o — coluna da geladeira e porta do serviço 90 cm
+
+- **Coluna da geladeira:** painel lateral norte em madeira clara, do piso até 2,20 m (f1176), e travessa superior (f1177). O armário sobre a geladeira passou a ter profundidade total, 72 cm (f1130). A geladeira de 91 cm fica entre o painel e a parede sul.
+- A coluna avança ~15 cm além da frente da bancada (75 cm contra 60).
+- **Porta cozinha → serviço (f86):** de 80 para 90 cm. Livre até a geladeira: ~96 cm.
+- **Pendente:** folga lateral de ~1 cm entre a geladeira e o painel. Confirmar com o modelo escolhido a folga exigida para ventilação e abertura das portas a 90°.
+- Render: `estudo-11o-coluna-geladeira.png`.
