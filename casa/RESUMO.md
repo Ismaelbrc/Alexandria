@@ -81,3 +81,11 @@ Questionar as ideias dele antes de concordar. Nada de elogio vazio. Responder em
 - Janela do quarto 2 ajustada para ficar só no quarto (parede leste, jardim).
 - Vidro alto do hall na fachada removido. Na frente resta só a porta de entrada.
 - Imagens: estudo-09h-planta-frente.png, estudo-09h-fachada-cega.png.
+
+## Estudo 09i – fachada fechada para a vista, aberta para a luz
+- Vidro alto do hall de volta (4,40 × 2,30 m, a partir de 3,40 m), com muxarabi de ripas de madeira por fora (5 cm, eixo a cada 10 cm).
+- Frontão da nave revestido em madeira vertical.
+- Frente dos jardins (oeste e leste) fechada com ripado de 3 m e requadro de aço.
+- Cobertura com pilares no recuo removida. Entrou uma marquise em balanço de 3 m, aço com forro de madeira, altura livre de 3 m (LC 364/2023, art. 95).
+- Vagas descobertas no recuo (art. 110 §2). Editor: garagem cov 0, passeio coberto só nos 3 m da marquise.
+- Imagem: estudo-09i-fachada-ripado-marquise.png.

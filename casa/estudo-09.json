@@ -1,1 +1,363 @@
-{"lot": {"w": 20, "d": 64, "recuo": 5}, "rooms": [{"id": "r1", "name": "Garagem 3 carros (coberta, aço)", "cat": "garagem", "x": 11, "y": 0, "w": 9, "h": 5, "f": 0, "cov": 1}, {"id": "r34", "name": "Passeio coberto até a porta", "cat": "circ", "x": 9.5, "y": 0, "w": 1.5, "h": 5, "f": 0, "cov": 1}, {"id": "r2", "name": "Jardim oeste / serviço", "cat": "externo", "x": 0, "y": 5, "w": 2.5, "h": 24, "f": 0, "cov": 0}, {"id": "r3", "name": "Jardim de inverno (frente)", "cat": "verde", "x": 17.5, "y": 5, "w": 2.5, "h": 10.5, "f": 0, "cov": 0}, {"id": "r4", "name": "Jardim de inverno (fundo)", "cat": "verde", "x": 17.5, "y": 20, "w": 2.5, "h": 9, "f": 0, "cov": 0}, {"id": "r5", "name": "Hall de entrada (pé-direito duplo)", "cat": "circ", "x": 7, "y": 5, "w": 6, "h": 5, "f": 0, "cov": 1}, {"id": "r7", "name": "Banho + armário 4", "cat": "banho", "x": 2.5, "y": 5, "w": 4.5, "h": 2, "f": 0, "cov": 1}, {"id": "r8", "name": "Quarto 4", "cat": "intimo", "x": 2.5, "y": 7, "w": 4.5, "h": 3.5, "f": 0, "cov": 1}, {"id": "r9", "name": "Quarto 3", "cat": "intimo", "x": 2.5, "y": 10.5, "w": 4.5, "h": 3.5, "f": 0, "cov": 1}, {"id": "r10", "name": "Banho + armário 3", "cat": "banho", "x": 2.5, "y": 14, "w": 4.5, "h": 2, "f": 0, "cov": 1}, {"id": "r11", "name": "Biblioteca (aberta p/ reentrância)", "cat": "social", "x": 13, "y": 10.5, "w": 4.5, "h": 5, "f": 0, "cov": 1}, {"id": "r12", "name": "Quarto 2", "cat": "intimo", "x": 13, "y": 7, "w": 4.5, "h": 3.5, "f": 0, "cov": 1}, {"id": "r13", "name": "Banho + armário 2", "cat": "banho", "x": 13, "y": 5, "w": 4.5, "h": 2, "f": 0, "cov": 1}, {"id": "r14", "name": "Sala de TV (pé-direito duplo, TV na parede leste)", "cat": "social", "x": 7, "y": 10, "w": 6, "h": 6, "f": 0, "cov": 1}, {"id": "r15", "name": "Reentrância verde", "cat": "verde", "x": 13, "y": 15.5, "w": 7, "h": 4.5, "f": 0, "cov": 0}, {"id": "r16", "name": "Closet master (entrada pela reentrância)", "cat": "banho", "x": 13, "y": 20, "w": 2, "h": 5, "f": 0, "cov": 1}, {"id": "r17", "name": "Banho master", "cat": "banho", "x": 15, "y": 20, "w": 2.5, "h": 5, "f": 0, "cov": 1}, {"id": "r18", "name": "Quarto master", "cat": "intimo", "x": 13, "y": 25, "w": 4.5, "h": 4, "f": 0, "cov": 1}, {"id": "r19", "name": "Lavabo", "cat": "banho", "x": 4.5, "y": 16, "w": 2.5, "h": 2.5, "f": 0, "cov": 1}, {"id": "r20", "name": "Despensa", "cat": "servico", "x": 2.5, "y": 16, "w": 2, "h": 2.5, "f": 0, "cov": 1}, {"id": "r21", "name": "Área de serviço", "cat": "servico", "x": 2.5, "y": 18.5, "w": 4.5, "h": 2.5, "f": 0, "cov": 1}, {"id": "r22", "name": "Cozinha integrada (pé-direito duplo)", "cat": "social", "x": 2.5, "y": 21, "w": 4.5, "h": 8, "f": 0, "cov": 1}, {"id": "r23", "name": "Estar + jantar (pé-direito duplo)", "cat": "social", "x": 7, "y": 16, "w": 6, "h": 13, "f": 0, "cov": 1}, {"id": "r24", "name": "Churrasqueira", "cat": "social", "x": 0, "y": 29, "w": 5, "h": 5, "f": 0, "cov": 1}, {"id": "r25", "name": "Oficina", "cat": "ala", "x": 0, "y": 34, "w": 5, "h": 4, "f": 0, "cov": 1}, {"id": "r26", "name": "Escritório", "cat": "ala", "x": 0, "y": 34, "w": 5, "h": 4, "f": 1, "cov": 1}, {"id": "r27", "name": "Banho hóspede", "cat": "banho", "x": 17.5, "y": 29, "w": 2.5, "h": 2.5, "f": 0, "cov": 1}, {"id": "r28", "name": "Banho piscina", "cat": "banho", "x": 15, "y": 29, "w": 2.5, "h": 2.5, "f": 0, "cov": 1}, {"id": "r29", "name": "Quarto hóspede", "cat": "intimo", "x": 15, "y": 31.5, "w": 5, "h": 3.5, "f": 0, "cov": 1}, {"id": "r30", "name": "Deck", "cat": "externo", "x": 5, "y": 29, "w": 10, "h": 3, "f": 0, "cov": 0}, {"id": "r31", "name": "Piscina infantil", "cat": "agua", "x": 7, "y": 32, "w": 6, "h": 4, "f": 0, "cov": 0}, {"id": "r32", "name": "Raia 25 m", "cat": "agua", "x": 8.75, "y": 36, "w": 2.5, "h": 25, "f": 0, "cov": 0}], "v": 1, "savedAt": 1797156000000}
+{
+ "lot": {
+  "w": 20,
+  "d": 64,
+  "recuo": 5
+ },
+ "rooms": [
+  {
+   "cat": "garagem",
+   "cov": 0,
+   "f": 0,
+   "h": 5,
+   "id": "r1",
+   "name": "Garagem 3 vagas (descoberta, no recuo)",
+   "w": 9,
+   "x": 11,
+   "y": 0
+  },
+  {
+   "cat": "circ",
+   "cov": 1,
+   "f": 0,
+   "h": 3,
+   "id": "r34",
+   "name": "Passeio sob marquise em balanço 3 m",
+   "w": 1.5,
+   "x": 9.5,
+   "y": 2
+  },
+  {
+   "cat": "externo",
+   "cov": 0,
+   "f": 0,
+   "h": 24,
+   "id": "r2",
+   "name": "Jardim oeste / serviço",
+   "w": 2.5,
+   "x": 0,
+   "y": 5
+  },
+  {
+   "cat": "verde",
+   "cov": 0,
+   "f": 0,
+   "h": 10.5,
+   "id": "r3",
+   "name": "Jardim de inverno (frente)",
+   "w": 2.5,
+   "x": 17.5,
+   "y": 5
+  },
+  {
+   "cat": "verde",
+   "cov": 0,
+   "f": 0,
+   "h": 9,
+   "id": "r4",
+   "name": "Jardim de inverno (fundo)",
+   "w": 2.5,
+   "x": 17.5,
+   "y": 20
+  },
+  {
+   "cat": "circ",
+   "cov": 1,
+   "f": 0,
+   "h": 5,
+   "id": "r5",
+   "name": "Hall de entrada (pé-direito duplo)",
+   "w": 6,
+   "x": 7,
+   "y": 5
+  },
+  {
+   "cat": "banho",
+   "cov": 1,
+   "f": 0,
+   "h": 2,
+   "id": "r7",
+   "name": "Banho + armário 4",
+   "w": 4.5,
+   "x": 2.5,
+   "y": 5
+  },
+  {
+   "cat": "intimo",
+   "cov": 1,
+   "f": 0,
+   "h": 3.5,
+   "id": "r8",
+   "name": "Quarto 4",
+   "w": 4.5,
+   "x": 2.5,
+   "y": 7
+  },
+  {
+   "cat": "intimo",
+   "cov": 1,
+   "f": 0,
+   "h": 3.5,
+   "id": "r9",
+   "name": "Quarto 3",
+   "w": 4.5,
+   "x": 2.5,
+   "y": 10.5
+  },
+  {
+   "cat": "banho",
+   "cov": 1,
+   "f": 0,
+   "h": 2,
+   "id": "r10",
+   "name": "Banho + armário 3",
+   "w": 4.5,
+   "x": 2.5,
+   "y": 14
+  },
+  {
+   "cat": "social",
+   "cov": 1,
+   "f": 0,
+   "h": 5,
+   "id": "r11",
+   "name": "Biblioteca (aberta p/ reentrância)",
+   "w": 4.5,
+   "x": 13,
+   "y": 10.5
+  },
+  {
+   "cat": "intimo",
+   "cov": 1,
+   "f": 0,
+   "h": 3.5,
+   "id": "r12",
+   "name": "Quarto 2",
+   "w": 4.5,
+   "x": 13,
+   "y": 7
+  },
+  {
+   "cat": "banho",
+   "cov": 1,
+   "f": 0,
+   "h": 2,
+   "id": "r13",
+   "name": "Banho + armário 2",
+   "w": 4.5,
+   "x": 13,
+   "y": 5
+  },
+  {
+   "cat": "social",
+   "cov": 1,
+   "f": 0,
+   "h": 6,
+   "id": "r14",
+   "name": "Sala de TV (pé-direito duplo, TV na parede leste)",
+   "w": 6,
+   "x": 7,
+   "y": 10
+  },
+  {
+   "cat": "verde",
+   "cov": 0,
+   "f": 0,
+   "h": 4.5,
+   "id": "r15",
+   "name": "Reentrância verde",
+   "w": 7,
+   "x": 13,
+   "y": 15.5
+  },
+  {
+   "cat": "banho",
+   "cov": 1,
+   "f": 0,
+   "h": 5,
+   "id": "r16",
+   "name": "Closet master (entrada pela reentrância)",
+   "w": 2,
+   "x": 13,
+   "y": 20
+  },
+  {
+   "cat": "banho",
+   "cov": 1,
+   "f": 0,
+   "h": 5,
+   "id": "r17",
+   "name": "Banho master",
+   "w": 2.5,
+   "x": 15,
+   "y": 20
+  },
+  {
+   "cat": "intimo",
+   "cov": 1,
+   "f": 0,
+   "h": 4,
+   "id": "r18",
+   "name": "Quarto master",
+   "w": 4.5,
+   "x": 13,
+   "y": 25
+  },
+  {
+   "cat": "banho",
+   "cov": 1,
+   "f": 0,
+   "h": 2.5,
+   "id": "r19",
+   "name": "Lavabo",
+   "w": 2.5,
+   "x": 4.5,
+   "y": 16
+  },
+  {
+   "cat": "servico",
+   "cov": 1,
+   "f": 0,
+   "h": 2.5,
+   "id": "r20",
+   "name": "Despensa",
+   "w": 2,
+   "x": 2.5,
+   "y": 16
+  },
+  {
+   "cat": "servico",
+   "cov": 1,
+   "f": 0,
+   "h": 2.5,
+   "id": "r21",
+   "name": "Área de serviço",
+   "w": 4.5,
+   "x": 2.5,
+   "y": 18.5
+  },
+  {
+   "cat": "social",
+   "cov": 1,
+   "f": 0,
+   "h": 8,
+   "id": "r22",
+   "name": "Cozinha integrada (pé-direito duplo)",
+   "w": 4.5,
+   "x": 2.5,
+   "y": 21
+  },
+  {
+   "cat": "social",
+   "cov": 1,
+   "f": 0,
+   "h": 13,
+   "id": "r23",
+   "name": "Estar + jantar (pé-direito duplo)",
+   "w": 6,
+   "x": 7,
+   "y": 16
+  },
+  {
+   "cat": "social",
+   "cov": 1,
+   "f": 0,
+   "h": 5,
+   "id": "r24",
+   "name": "Churrasqueira",
+   "w": 5,
+   "x": 0,
+   "y": 29
+  },
+  {
+   "cat": "ala",
+   "cov": 1,
+   "f": 0,
+   "h": 4,
+   "id": "r25",
+   "name": "Oficina",
+   "w": 5,
+   "x": 0,
+   "y": 34
+  },
+  {
+   "cat": "ala",
+   "cov": 1,
+   "f": 1,
+   "h": 4,
+   "id": "r26",
+   "name": "Escritório",
+   "w": 5,
+   "x": 0,
+   "y": 34
+  },
+  {
+   "cat": "banho",
+   "cov": 1,
+   "f": 0,
+   "h": 2.5,
+   "id": "r27",
+   "name": "Banho hóspede",
+   "w": 2.5,
+   "x": 17.5,
+   "y": 29
+  },
+  {
+   "cat": "banho",
+   "cov": 1,
+   "f": 0,
+   "h": 2.5,
+   "id": "r28",
+   "name": "Banho piscina",
+   "w": 2.5,
+   "x": 15,
+   "y": 29
+  },
+  {
+   "cat": "intimo",
+   "cov": 1,
+   "f": 0,
+   "h": 3.5,
+   "id": "r29",
+   "name": "Quarto hóspede",
+   "w": 5,
+   "x": 15,
+   "y": 31.5
+  },
+  {
+   "cat": "externo",
+   "cov": 0,
+   "f": 0,
+   "h": 3,
+   "id": "r30",
+   "name": "Deck",
+   "w": 10,
+   "x": 5,
+   "y": 29
+  },
+  {
+   "cat": "agua",
+   "cov": 0,
+   "f": 0,
+   "h": 4,
+   "id": "r31",
+   "name": "Piscina infantil",
+   "w": 6,
+   "x": 7,
+   "y": 32
+  },
+  {
+   "cat": "agua",
+   "cov": 0,
+   "f": 0,
+   "h": 25,
+   "id": "r32",
+   "name": "Raia 25 m",
+   "w": 2.5,
+   "x": 8.75,
+   "y": 36
+  }
+ ],
+ "v": 1,
+ "savedAt": "2026-12-13T12:00:00Z"
+}
