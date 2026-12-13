@@ -37,3 +37,25 @@ Levantamento feito em 13/12/2026 com busca na web. A lista inclui só o que tem 
 - **Ele trabalha mais com interiores e reforma do que com casa térrea construída do zero.** Não encontrei nenhuma casa nova, com arquitetura completa, assinada por ele. Na casa de Trancoso, a arquitetura é de outro escritório.
 - **A linguagem dele quase não usa aço e vidro.** Ela é quente, colorida e artesanal. Isso combina com o caminho "casa de campo contemporânea" (telha aparente e madeira) e bate de frente com "aço e vidro ao máximo".
 - Fontes a consultar direto, ainda não lidas: o portfólio em todosarquitetura.com, mauricioarruda.net e a matéria original da Casa Vogue sobre Trancoso.
+
+## Design de produto (móveis e objetos)
+
+| Peça / coleção | Fabricante | Materiais e ideia | Onde pode entrar na casa | Fonte |
+|---|---|---|---|---|
+| **Poltrona Guaruçá** | Lider Interiores (BH) | Escultural, inspirada no caranguejo guaruçá; braços de madeira maciça, costura aparente, feita para ser vista de todos os lados (página do iF Design) | Estar de pé-direito duplo, solta no meio, de frente para a piscina | ifdesign.com |
+| **Banco Manguezal** (2024) | Lider Interiores | Brutalista, escultural | Hall de entrada e deck coberto | ifdesign.com |
+| **Espreguiçadeira Quintal** | Tidelli | Área externa; conforto, durabilidade, 100% feita no Brasil; um dos sucessos da marca | Deck e borda da raia | tidelli.com |
+| **Coletiva** (2014) | Própria | Tubo de ferro, tiras de couro, palha, cinta de nylon, madeira, vidro. Três peças: cadeira/estação de trabalho, banco/mesa de centro, biombo/arara; mais daybed e suporte de planta de parede | Escritório (2º piso), oficina e varanda da master | designboom.com, we-heart.com |
+| **Luminárias Tereza** (linha Coletiva) | Própria | Sacolas plásticas coloridas de feira sobre armação de arame usada em armadilha de pesca | Churrasqueira e cozinha (pendentes) | designboom.com |
+| **José** (c. 2010) | Própria | Armários e racks de mídia com caixotes plásticos coloridos; preocupação ambiental | Sala de TV, quarto das crianças e oficina | design-milk.com, trendhunter.com |
+| **Retalhos** | Com Assimply Studio e Retropy | Mesas de material reaproveitado; a parte dele é granilite com resíduo de mármore | Mesa de jantar ou bancada da cozinha | elle.com.br |
+| Armário "cmylk" | Própria | Base branca com pontos de cor (CMYK) | Closet e biblioteca | design-milk.com |
+| Coleções Tok&Stok (desde 2015) | Tok&Stok | Na busca não aparecem os nomes das peças | — | exame.com, mercadoeconsumo.com.br |
+| Loja MAU (Santa Cecília, SP) | — | Design dele, garimpo e artesanato brasileiro | Fonte para comprar os objetos | elle.com.br |
+
+### O que isso diz sobre a linguagem
+
+- **Aço aparece como tubo de ferro leve e pintado** (Coletiva), e não como estrutura pesada aparente.
+- **Madeira maciça e escultural** (Guaruçá, Manguezal).
+- **Cor vem de objeto popular reaproveitado**: sacola de feira, caixote plástico, granilite de resíduo.
+- **Peças com mais de uma função** (Coletiva) e muito artesanato brasileiro.
