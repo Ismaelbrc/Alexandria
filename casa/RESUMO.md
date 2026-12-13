@@ -34,6 +34,25 @@ Estado em 13/12/2026. Serve para retomar o trabalho em uma conversa nova.
 - "Hall com 4 slots": o pedido não foi entendido e falta esclarecer com o dono.
 - Próximo passo: paredes, portas e janelas, 3D e render. A ferramenta preferida é o 3D New Era AI, pelo conector `https://mcp.3dneweraai.com/mcp`. A alternativa é o openPlan3D, importando um JSON.
 
+
+## Estudo 09 (sobre o estudo 08) — atual
+
+- **Sala:** o teste em 3D mostrou que a sala de 6 × 13 m parecia um corredor. A cozinha foi dividida em duas:
+  - cozinha de apoio fechada, de 4,5 × 3 m, junto da área de serviço;
+  - cozinha gourmet de 4,5 × 5 m, sem parede para a sala.
+  
+  Assim, o fundo da sala ficou com 10,5 m de largura, de frente para a piscina, com a churrasqueira logo atrás da gourmet.
+- **Lavabo e despensa trocados de lugar:** o lavabo estava preso atrás da despensa, sem acesso. Agora ele abre para a sala.
+- **Banho da piscina e banho de hóspede trocados de lugar:** o banho da piscina agora abre direto para o deck.
+- **Dados:** `casa/estudo-09.json`, também no editor (db v13). O gerador de paredes é `casa/estudo09_para_3d.py`.
+- **3D New Era AI:** projeto "Casa em U – estudo 09" com casa inteira (paredes 3 m, lajes, portas, janelas, piscina, escritório no 2º piso). Coordenadas: X = x·100, Y = (64 − y)·100, em cm. A rua fica embaixo e o norte em cima.
+- **Ainda em aberto no 3D:**
+  - escada da oficina para o escritório;
+  - telhado e platibanda reais;
+  - lavabo sem janela (precisa de exaustão);
+  - a porta da suíte master ainda abre na sala de jantar;
+  - não pode haver janela na divisa (a janela do banho de hóspede no limite direito foi retirada).
+
 ## Preferências do dono
 
 Questionar as ideias dele antes de concordar. Nada de elogio vazio. Responder em português.
