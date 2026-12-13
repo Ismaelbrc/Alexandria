@@ -322,3 +322,14 @@ Pedido: biblioteca no lugar da suíte master; suíte master no lugar de bibliote
 - Varal no jardim de inverno leste.
 
 Renders: `estudo-11q-planta.png`, `estudo-11q-cozinha-leste.png`.
+
+## Estudo 11r — coluna da geladeira e torre quente na cozinha leste
+
+- Parede sul da cozinha (divisa com a despensa), entre a porta da despensa e a porta do serviço:
+  - painel lateral oeste;
+  - geladeira de 91 cm;
+  - painel lateral leste;
+  - **torre quente de 60 cm** com forno e micro-ondas embutidos, gavetões embaixo e armário em cima.
+- Armário basculante sobre a geladeira com profundidade total e travessa superior a 2,20 m. Tudo em madeira clara (f1437–f1443).
+- Folgas: ~2,5 cm de cada lado da geladeira. A porta da despensa (até x 13,85) fica livre do painel oeste (x 13,91).
+- Render: `estudo-11r-coluna-geladeira-leste.png`.
