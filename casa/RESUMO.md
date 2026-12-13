@@ -94,3 +94,13 @@ Questionar as ideias dele antes de concordar. Nada de elogio vazio. Responder em
 - Marquise estendida de 10,50 m para 13,00 m de fachada (x 7 a 20 m), sempre com 3 m de balanço.
 - Na frente do jardim leste não há parede para ancorar a marquise. Entraram um pilar e uma viga de aço no alinhamento da fachada, fora do recuo.
 - Imagem: estudo-09j-marquise-ate-divisa-leste.png.
+
+## Estudo 09k – fachada pela referência (pedra clara + madeira)
+- Referência: referencia-fachada-pedra-madeira.jpg.
+- Fachada frontal inteira em placas claras 120×40 (no lugar de um travertino). Madeira só nos elementos: muxarabi, porta, veneziana e mãos-francesas.
+- Porta pivotante de madeira, 1,50 × 2,90 m.
+- Veneziana fixa de madeira com lâminas horizontais ao lado da porta.
+- Marquise com testeira de madeira escura e três mãos-francesas de madeira; continua em balanço, sem pilar no recuo.
+- Pisantes claros no gramado, da rua até a porta. O passeio contínuo saiu.
+- A palmeira não entrou: o catálogo não tem palmeira, e a árvore genérica parecia um poste.
+- Imagem: estudo-09k-fachada-referencia-travertino.png.
