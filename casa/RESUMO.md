@@ -265,3 +265,11 @@ Pedido: biblioteca no lugar da suíte master; suíte master no lugar de bibliote
 - **Armários superiores:** em madeira clara, basculantes, só nos trechos sem janela, mais um sobre a geladeira. Vão para a coifa de 60 cm, com duto pela parede oeste.
 - **Pendentes da ilha:** todos a 1,70 m (antes um estava a 1,90 m). Agora pendem do forro a ~6 m: cabos de ~4,3 m.
 - Render: `estudo-11m-cozinha-bancada.png`.
+
+## Estudo 11n — janela sul estreitada e gaveteiros
+
+- **Janela sul da cozinha (f106):** passou de 150 para 120 cm. O lado norte ficou no lugar e a janela agora vai de y 33,05 a 34,25.
+- **Geladeira side-by-side de 92 cm** na ponta sul, com 5 cm de ventilação. Armário superior de 92 cm sobre ela.
+- **Base reorganizada:** porta (64), gaveteiro (64), gaveteiro (80), **fogão 60**, gaveteiro (75), gaveteiro (65), **cuba 80**, portas (65 + 68 + 66,5). São 4 gaveteiros: 2 de cada lado do fogão, o segundo encostado na cuba.
+- Tampo contínuo de 6,90 m.
+- Render: `estudo-11n-cozinha-gaveteiros.png`.
