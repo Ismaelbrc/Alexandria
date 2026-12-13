@@ -160,3 +160,9 @@ Questionar as ideias dele antes de concordar. Nada de elogio vazio. Responder em
 - Três poltronas em roda, viradas para o jardim. A concentração fica no escritório.
 - Câmera 9: "Biblioteca social (estante e jardim)".
 - Imagem: estudo-09r-biblioteca-social.png.
+
+## Estudo 09s – viga de aço sobre o vão da biblioteca
+- O pano de parede de 3 m acima do vão entre a sala de TV e a biblioteca, que parecia uma viga de concreto, foi trocado por:
+  - uma viga de aço perfil I de 30 cm a 3,00 m de altura;
+  - vidro alto de 4,90 × 2,65 m acima dela, até o topo da parede da nave.
+- Imagem: estudo-09s-viga-aco-vidro-alto.png.
