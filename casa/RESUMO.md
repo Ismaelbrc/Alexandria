@@ -256,3 +256,12 @@ Pedido: biblioteca no lugar da suíte master; suíte master no lugar de bibliote
 
 - Duas torres retráteis (4 tomadas + USB-C, furo Ø100 mm) no tampo da ilha f130, lado de trabalho, nas pontas norte e sul (f679, f680).
 - Precisam de eletroduto pelo contrapiso e circuito próprio de 20 A com DR.
+
+## Estudo 11m — bancada contínua, armários superiores e forro da cozinha
+
+- **Forro:** a cozinha tinha teto plano a 3,00 m num ambiente de pé-direito duplo. Esse teto escondia o vidro alto f208 (peitoril a 3,10 m). Foi removido e trocado por um forro de madeira clara inclinado sob o telhado (f681), de 5,94 m no beiral a 6,67 m na cumeeira.
+- **Bancada da parede oeste (w147):** 7,15 m contínuos, tampo de pedra escura, frentes verde-acinzentadas com puxador cava. Fogão de 60 cm entre as janelas (y ≈ 34,6). Cuba de 80 cm sob a janela f107.
+- **Geladeira:** movida para a ponta sul (junto à porta do serviço). Vão de 72 cm: side-by-side **não cabe**.
+- **Armários superiores:** em madeira clara, basculantes, só nos trechos sem janela, mais um sobre a geladeira. Vão para a coifa de 60 cm, com duto pela parede oeste.
+- **Pendentes da ilha:** todos a 1,70 m (antes um estava a 1,90 m). Agora pendem do forro a ~6 m: cabos de ~4,3 m.
+- Render: `estudo-11m-cozinha-bancada.png`.
