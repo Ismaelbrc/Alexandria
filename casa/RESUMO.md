@@ -209,3 +209,13 @@ Questionar as ideias dele antes de concordar. Nada de elogio vazio. Responder em
 - Removida a porta antiga que sobrou no vão livre entre a sala de TV e a biblioteca.
 - O "forro" era o beiral do telhado do quarto 2, que avançava 60 cm para dentro da biblioteca a cerca de 2,80 m. O telhado foi refeito para o beiral terminar na parede da biblioteca.
 - Imagem: estudo-10d-biblioteca-sem-forro-porta.png.
+
+## Estudo 10e — garagem fechada, sem marquise
+
+- Removidos: laje em balanço da garagem (avançava 60 cm no recuo e cobria o corredor de pedestres), viga frontal e 3 pilares de aço.
+- Garagem fechada: paredes de 3,20 m revestidas no mesmo travertino da fachada (x 10,0–18,95 m, y 5–10 m), laje plana impermeabilizada sem beiral (alinhada à face das paredes, nada sobre o recuo).
+- Portão basculante ripado de madeira de 8,20 m na frente (3 vagas).
+- Porta interna garagem → hall (90 cm): acesso do carro à casa coberto.
+- A entrada de pedestres a leste (90 cm) agora fica descoberta do portão até o início da cobertura de vidro do corredor.
+- Editor: v23 (r1 e r5 renomeados).
+- Render: estudo-10e-garagem-fechada.png

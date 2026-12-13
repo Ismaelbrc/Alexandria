@@ -11,7 +11,7 @@
    "f": 0,
    "h": 5,
    "id": "r1",
-   "name": "Garagem coberta 3 vagas (fora do recuo)",
+   "name": "Garagem fechada 3 vagas (portão ripado, fora do recuo)",
    "w": 9,
    "x": 10,
    "y": 5
@@ -77,7 +77,7 @@
    "f": 0,
    "h": 5,
    "id": "r5",
-   "name": "Hall (pé-direito duplo, sem porta p/ rua; espelho d'água à frente)",
+   "name": "Hall (pé-direito duplo, porta p/ garagem; espelho d'água à frente)",
    "w": 6,
    "x": 7,
    "y": 10
