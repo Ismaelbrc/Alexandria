@@ -104,3 +104,12 @@ Questionar as ideias dele antes de concordar. Nada de elogio vazio. Responder em
 - Pisantes claros no gramado, da rua até a porta. O passeio contínuo saiu.
 - A palmeira não entrou: o catálogo não tem palmeira, e a árvore genérica parecia um poste.
 - Imagem: estudo-09k-fachada-referencia-travertino.png.
+
+## Estudo 09l – corredor de entrada pelo jardim de inverno leste
+- Referência: referencia-corredor-vidro.jpg.
+- O jardim de inverno leste (2,5 m de largura) virou corredor de entrada até a reentrância. O piso é de pedrisco com pisantes, e o portão é ripado.
+- Os 3 m da frente ficam descobertos, para a chuva molhar o jardim. Os 7,5 m seguintes têm cobertura de vidro sobre vigas de aço, a 3 m de altura.
+- Muro na divisa leste com canteiro e plantas.
+- A biblioteca ganhou um pano de vidro de 4,40 × 2,80 m para o corredor. Saíram duas janelas que se sobrepunham.
+- Nova câmera 4: "Corredor do jardim → reentrância".
+- Imagem: estudo-09l-corredor-vidro-jardim.png.
