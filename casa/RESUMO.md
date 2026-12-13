@@ -50,8 +50,14 @@ Estado em 13/12/2026. Serve para retomar o trabalho em uma conversa nova.
   - escada da oficina para o escritório;
   - telhado e platibanda reais;
   - lavabo sem janela (precisa de exaustão);
-  - a porta da suíte master ainda abre na sala de jantar;
   - não pode haver janela na divisa (a janela do banho de hóspede no limite direito foi retirada).
+
+## Estudo 09b — suíte master (pedido do dono)
+
+- **Entrada da suíte:** agora é pela reentrância verde, numa porta na face da frente da suíte. A porta que abria para a sala de jantar foi eliminada.
+- **Closet de passagem** (2 × 5 m) do lado da sala, com o **banho master** (2,5 × 5 m) ao lado, com janela para o jardim de inverno. O **quarto** continua no fundo (4,5 × 4 m).
+- **Ponto aberto:** para chegar à suíte é preciso passar pela reentrância, que é descoberta. Falta definir uma passarela coberta ou pergolado com vidro para os dias de chuva, ou fazer a reentrância parcialmente coberta.
+- **Ponto aberto:** a cabeceira da cama fica na parede comum com a sala, o que pede isolamento acústico (drywall duplo com lã ou alvenaria).
 
 ## Preferências do dono
 
