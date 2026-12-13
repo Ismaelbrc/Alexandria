@@ -219,3 +219,12 @@ Questionar as ideias dele antes de concordar. Nada de elogio vazio. Responder em
 - A entrada de pedestres a leste (90 cm) agora fica descoberta do portão até o início da cobertura de vidro do corredor.
 - Editor: v23 (r1 e r5 renomeados).
 - Render: estudo-10e-garagem-fechada.png
+
+## Estudo 11 (só planta, editor v24) — troca biblioteca / suíte master / quarto 2
+
+Pedido: biblioteca no lugar da suíte master; suíte master no lugar de biblioteca + quarto 2; quarto 2 no lugar do hall.
+
+- Suíte master (x 13–17,5, y 10–20,5): banho (frente) → closet → quarto (5 m, porta p/ sala de TV).
+- Biblioteca (x 13–17,5, y 25–34): 4,5 × 9 m, aberta p/ estar e reentrância.
+- Hall eliminado: corredor 1,20 m (acesso ao Quarto 4, que abria no hall) + Quarto 2 (2,8 × 5) + banho/armário 2 (atrás da garagem).
+- Pendências: porta garagem → casa (caía no hall), quarto master na parede da TV, privacidade da master no caminho de entrada, 3D ainda não alterado.

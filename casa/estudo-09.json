@@ -77,8 +77,8 @@
    "f": 0,
    "h": 5,
    "id": "r5",
-   "name": "Hall (pé-direito duplo, porta p/ garagem; espelho d'água à frente)",
-   "w": 6,
+   "name": "Corredor 1,20 (sala de TV → Quarto 4 e Quarto 2; janela p/ espelho d'água)",
+   "w": 1.2,
    "x": 7,
    "y": 10
   },
@@ -130,33 +130,33 @@
    "cat": "social",
    "cov": 1,
    "f": 0,
-   "h": 5,
+   "h": 9,
    "id": "r11",
-   "name": "Biblioteca social pé-direito duplo (aberta p/ sala de TV, estante 5,6 m, vidro p/ jardim)",
+   "name": "Biblioteca social pé-direito duplo (antiga suíte master; aberta p/ estar e reentrância)",
    "w": 4.5,
    "x": 13,
-   "y": 15.5
+   "y": 25
   },
   {
    "cat": "intimo",
    "cov": 1,
    "f": 0,
-   "h": 3.5,
+   "h": 5,
    "id": "r12",
-   "name": "Quarto 2",
-   "w": 4.5,
-   "x": 13,
-   "y": 12
+   "name": "Quarto 2 (antigo hall; janela p/ espelho d'água)",
+   "w": 2.8,
+   "x": 8.2,
+   "y": 10
   },
   {
    "cat": "banho",
    "cov": 1,
    "f": 0,
-   "h": 2,
+   "h": 5,
    "id": "r13",
-   "name": "Banho + armário 2",
-   "w": 4.5,
-   "x": 13,
+   "name": "Banho + armário 2 (atrás da garagem, ventilação zenital)",
+   "w": 2,
+   "x": 11,
    "y": 10
   },
   {
@@ -165,7 +165,7 @@
    "f": 0,
    "h": 6,
    "id": "r14",
-   "name": "Sala de TV (pé-direito duplo, TV na parede oeste)",
+   "name": "Sala de TV (pé-direito duplo; parede p/ suíte master)",
    "w": 6,
    "x": 7,
    "y": 15
@@ -185,34 +185,34 @@
    "cat": "banho",
    "cov": 1,
    "f": 0,
-   "h": 5,
+   "h": 3,
    "id": "r16",
-   "name": "Closet master (entrada pela reentrância)",
-   "w": 2,
+   "name": "Closet master",
+   "w": 4.5,
    "x": 13,
-   "y": 25
+   "y": 12.5
   },
   {
    "cat": "banho",
    "cov": 1,
    "f": 0,
-   "h": 5,
+   "h": 2.5,
    "id": "r17",
    "name": "Banho master",
-   "w": 2.5,
-   "x": 15,
-   "y": 25
+   "w": 4.5,
+   "x": 13,
+   "y": 10
   },
   {
    "cat": "intimo",
    "cov": 1,
    "f": 0,
-   "h": 4,
+   "h": 5,
    "id": "r18",
-   "name": "Quarto master",
+   "name": "Quarto master (porta p/ sala de TV)",
    "w": 4.5,
    "x": 13,
-   "y": 30
+   "y": 15.5
   },
   {
    "cat": "banho",
