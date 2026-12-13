@@ -64,8 +64,10 @@ A frente para a rua é baixa: garagem fechada com portão ripado, telhado baixo 
 | Banho piscina | 6,25 | 3,00 |
 | Banho hóspede | 6,25 | 3,00 |
 | Quarto hóspede | 17,50 | 3,00 |
-| **Total da casa (sem garagem)** | **≈ 434,75** | |
-| **Total com garagem** | **≈ 473,75** | |
+| Espaço técnico (anexo externo, jardim oeste) | 5,74 | 2,50 |
+| Casa de máquinas da piscina | 6,85 | 2,30 |
+| **Total da casa (sem garagem)** | **≈ 447,34** | |
+| **Total com garagem** | **≈ 486,34** | |
 
 Áreas úteis, medidas dentro das paredes; a área construída será maior por causa das paredes. A reentrância verde (31,5 m²) não entra no total: é jardim sob cobertura de vidro com abertura. O deck (30 m²) também não entra: é área externa coberta por marquise.
 
@@ -388,6 +390,9 @@ Em ordem de importância:
 11. **A biblioteca é grande (40,5 m²) para o uso atual:** uma estante e três poltronas.
 12. **A escada do escritório é externa e descoberta.**
 13. **Telha cerâmica a 18°:** confirmar a inclinação mínima com o fabricante.
+14. **O espaço técnico estreita o jardim oeste para 0,90 m** e tem só 5,74 m². A porta dele conflita com a porta do serviço.
+15. **A despensa ficou sem janela.** Precisa de grelha de ventilação ou exaustor.
+16. **A bomba de calor sobre o espaço técnico fica sob o beiral.** Garantir saída de ar livre ou mover para a laje da garagem.
 
 ---
 

@@ -243,3 +243,11 @@ Pedido: biblioteca no lugar da suíte master; suíte master no lugar de bibliote
 - 11i: faixa alta sobre a TV (2 × 2,80 × 1,70 a 4,20 m) em laminado leitoso, basculante motorizada; faixa superior do vidro norte do estar basculante.
 - 11j: tubos de luz no banho 2 e no corredor; forro de madeira clara inclinado na nave, biblioteca e quarto master.
 - Editor: v28. Memorial descritivo completo em MEMORIAL-DESCRITIVO.md.
+
+## Estudo 11k — espaço técnico e casa de máquinas (3D + editor v29)
+
+- **Espaço técnico** no jardim oeste, x 0,90–2,50 / y 20,40–24,25 (5,74 m², h 2,50, laje). Contém boiler 600 L, pressurização, recirculação, rack, quadro geral e inversor. A bomba de calor fica na laje. Porta para fora, ventilação oeste. Janela da despensa removida.
+- **Cisterna enterrada 6 m³** ao lado, x 0,20–2,40 / y 16,8–19,8.
+- **Casa de máquinas da piscina** x 5–7,5 / y 43–46 (6,85 m², h 2,30, madeira). Contém filtro, bombas, clorador e quadro do lazer. A bomba de calor da piscina fica na laje.
+- **Problemas:** passagem oeste 0,90 m; técnico abaixo de 6 m²; conflito de portas com o serviço; despensa sem janela; bomba de calor sob o beiral.
+- Planta: `estudo-11k-espaco-tecnico.png`.

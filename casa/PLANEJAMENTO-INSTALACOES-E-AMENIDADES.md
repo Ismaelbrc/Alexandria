@@ -465,7 +465,7 @@ Chuveiro Q/F, lavatório Q/F, bacia, ducha higiênica, ralo linear. Piso antider
 
 ---
 
-## 9. Espaço técnico (falta na planta)
+## 9. Espaço técnico (desenhado no Estudo 11k)
 
 Os sistemas centrais precisam de **um espaço técnico de 6–8 m²**, com porta para fora e ventilação. Abrigaria:
 - bombas de pressurização;
@@ -487,6 +487,22 @@ Os sistemas centrais precisam de **um espaço técnico de 6–8 m²**, com porta
 - **Casa de máquinas da piscina (opção C)**, junto à oficina: filtro, bombas, bomba de calor da piscina e quadro secundário.
 
 A **cisterna** fica enterrada no jardim oeste ou sob o acesso de veículos. As **condensadoras** e os **coletores solares** ficam na laje da garagem, com escada marinheiro.
+
+### 9.1 Como ficou desenhado (Estudo 11k)
+
+| Espaço | Posição (x, y em m) | Dimensões | Conteúdo |
+|---|---|---|---|
+| Espaço técnico | x 0,90–2,50; y 20,40–24,25 (jardim oeste, encostado na despensa/serviço) | 1,60 × 3,85 = 5,74 m² (interno ~5,2 m²), h 2,50, laje | Boiler 600 L, pressurização (2 bombas + inversor), recirculação + filtro, rack, quadro geral + inversor FV. Bomba de calor sobre a laje. Porta para fora (lado da rua), venezianas na face oeste. |
+| Cisterna enterrada | x 0,20–2,40; y 16,80–19,80 | 2,2 × 3,0, ~6 m³ | Ao lado do espaço técnico, sob o jardim oeste. Tampa de inspeção. |
+| Casa de máquinas da piscina | x 5,00–7,50; y 43–46 (entre a escada do escritório e a raia) | 2,50 × 3,00 = 6,85 m², h 2,30, revestida de madeira | Filtro, bombas, clorador, quadro secundário do lazer. Bomba de calor da piscina sobre a laje. Porta para fora na face norte. |
+
+**Problemas que ficaram:**
+- A passagem do jardim oeste cai para **0,90 m** junto ao espaço técnico.
+- O espaço técnico tem **5,74 m²**, abaixo da meta de 6–8 m². Gerador não cabe.
+- A **porta do técnico e a porta do serviço** abrem na mesma área.
+- A **despensa perdeu a janela**. Precisa de grelha ou exaustor.
+- A **bomba de calor sobre a laje do técnico fica sob o beiral**. Pode recircular ar quente. Precisa de ~1 m livre acima ou deve ir para a laje da garagem.
+- A **alimentação vem do hidrômetro** na frente: ~15 m de tubo até a cisterna.
 
 ---
 
