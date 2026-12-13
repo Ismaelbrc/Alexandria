@@ -113,3 +113,14 @@ Questionar as ideias dele antes de concordar. Nada de elogio vazio. Responder em
 - A biblioteca ganhou um pano de vidro de 4,40 × 2,80 m para o corredor. Saíram duas janelas que se sobrepunham.
 - Nova câmera 4: "Corredor do jardim → reentrância".
 - Imagem: estudo-09l-corredor-vidro-jardim.png.
+
+## Estudo 09m – cumeeira do hall paralela à rua; corredor de 90 cm
+- O telhado da nave foi dividido em dois:
+  - sala e cozinha mantêm a cumeeira N-S;
+  - o hall ganhou um telhado transversal com cumeeira paralela à rua, de 6 m de vão e 18°.
+- A fachada mostra o beiral horizontal a 6 m; saiu o frontão triangular (w161 e w162). As empenas do hall agora ficam nas laterais, acima das alas.
+- Jardim de inverno leste:
+  - todo verde, com plantas, de 1,45 m de largura;
+  - corredor de pedestre de 90 cm junto ao muro da divisa, com pedrisco e pisantes;
+  - cobertura de vidro só sobre o corredor, em balanço a partir do muro; os 3 m da frente ficam abertos e o jardim recebe chuva.
+- Nova câmera 5: "Corredor 90 cm → reentrância".
