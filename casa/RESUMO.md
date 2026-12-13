@@ -124,3 +124,8 @@ Questionar as ideias dele antes de concordar. Nada de elogio vazio. Responder em
   - corredor de pedestre de 90 cm junto ao muro da divisa, com pedrisco e pisantes;
   - cobertura de vidro só sobre o corredor, em balanço a partir do muro; os 3 m da frente ficam abertos e o jardim recebe chuva.
 - Nova câmera 5: "Corredor 90 cm → reentrância".
+
+## Estudo 09n – beiral de 1,20 m na nave
+- Os telhados do hall e da sala/cozinha foram refeitos com beiral de 1,20 m (antes 60 cm). Os telhados das alas continuam com 60 cm.
+- Na frente, o beiral avança 1,20 m sobre o recuo; o art. 69 do Código de Obras permite até 1,50 m.
+- Imagem: estudo-09n-beiral-120.png.
