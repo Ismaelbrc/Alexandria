@@ -191,3 +191,16 @@ Questionar as ideias dele antes de concordar. Nada de elogio vazio. Responder em
 - Porta do escritório reposicionada; a janela norte foi para x 2,65 a 4,85 m.
 - Câmeras 11 (escada) e 12 (biblioteca).
 - Imagens: estudo-10b-escada-L-escritorio.png e estudo-10b-biblioteca-pe-direito-duplo.png.
+
+## Estudo 10c – entrada só pelo leste, jardim frontal oeste
+- A marquise da frente já tinha saído no estudo 10; a garagem coberta cumpre essa função.
+- A porta do hall foi removida. O hall não tem mais porta para a rua.
+- Entrada principal de pedestres: faixa de 90 cm junto à divisa leste, da calçada até o portão do corredor de vidro, ao lado da garagem.
+- A garagem foi alargada para o oeste: 8,95 m, de x 10 a 18,95 m. A laje cobre também a faixa de pedestres. Os pilares de aço ficam em x 10, 14,4 e 19,9 m.
+- Jardim frontal oeste:
+  - espelho d'água de 2,5 × 2,5 m em frente ao hall, sob o muxarabi;
+  - duas árvores (o catálogo só tem árvore genérica em cone);
+  - três floreiras ao longo da fachada dos quartos;
+  - forrações.
+- Editor v22.
+- Imagens: estudo-10c-rua-jardim-frontal.png e estudo-10c-planta-frente.png.

@@ -12,8 +12,8 @@
    "h": 5,
    "id": "r1",
    "name": "Garagem coberta 3 vagas (fora do recuo)",
-   "w": 8.5,
-   "x": 11.5,
+   "w": 9,
+   "x": 10,
    "y": 5
   },
   {
@@ -22,9 +22,20 @@
    "f": 0,
    "h": 5,
    "id": "r34",
-   "name": "Jardim frontal aberto + acesso de veículos (recuo 5 m)",
-   "w": 20,
+   "name": "Jardim frontal oeste + acesso de veículos (recuo 5 m)",
+   "w": 19,
    "x": 0,
+   "y": 0
+  },
+  {
+   "cat": "circ",
+   "cov": 0,
+   "f": 0,
+   "h": 10,
+   "id": "r35",
+   "name": "Entrada principal de pedestres (leste, ao lado da garagem)",
+   "w": 1,
+   "x": 19,
    "y": 0
   },
   {
@@ -66,7 +77,7 @@
    "f": 0,
    "h": 5,
    "id": "r5",
-   "name": "Hall de entrada (pé-direito duplo)",
+   "name": "Hall (pé-direito duplo, sem porta p/ rua; espelho d'água à frente)",
    "w": 6,
    "x": 7,
    "y": 10
@@ -121,7 +132,7 @@
    "f": 0,
    "h": 5,
    "id": "r11",
-   "name": "Biblioteca social (aberta p/ sala de TV, estante na parede da reentrância, vidro p/ jardim)",
+   "name": "Biblioteca social pé-direito duplo (aberta p/ sala de TV, estante 5,6 m, vidro p/ jardim)",
    "w": 4.5,
    "x": 13,
    "y": 15.5
@@ -359,5 +370,5 @@
   }
  ],
  "v": 1,
- "savedAt": "2026-12-13T15:00:00Z"
+ "savedAt": "2026-12-13T16:00:00Z"
 }
